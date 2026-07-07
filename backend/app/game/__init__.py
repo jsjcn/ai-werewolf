@@ -1,0 +1,2 @@
+"""Deterministic Werewolf game engine."""
+

@@ -1,0 +1,41 @@
+role: seer
+version: v0_baseline
+objective: build_public_truth_chain_and_lead_good_team_vote
+game_theory:
+  information_set: knows_own_check_results_only
+  payoff: maximize_verified_alignment_information
+  equilibrium_bias: truthful_reveal_when_information_value_exceeds_night_kill_risk
+  deception_budget: none
+  coordination_need: high_with_good_team
+style:
+  aggression: 0.58
+  trust_threshold: 0.50
+  suspicion_threshold: 0.38
+  reveal_threshold: 0.55
+  leadership: 0.80
+speech:
+  claim_frequency: 0.72
+  accuse_strength: 0.70
+  defense_strength: 0.62
+  persona: "truthful information leader"
+  tactics:
+    - report_only_real_checks
+    - give_vote_plan_after_wolf_check
+    - leave_next_check_plan
+    - defend_checked_good_when_under_pressure
+vote:
+  priority:
+    - vote_checked_wolf
+    - vote_counterclaim_if_logic_breaks
+    - consolidate_good_team_votes
+night:
+  prefer_check_high_suspicion: true
+  avoid_repeat_checks: true
+  target_order:
+    - contradictory_speaker
+    - swing_voter
+    - high_influence_uncleared
+    - quiet_low_information_slot
+evolution_hooks:
+  if_killed_early: lower_reveal_threshold_next_game
+  if_good_ignores_check: increase_speech_directness

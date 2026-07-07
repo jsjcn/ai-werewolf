@@ -1,0 +1,12 @@
+role: villager
+version: evolved_candidate
+style:
+  aggression: 0.43
+  trust_threshold: 0.53
+  suspicion_threshold: 0.55
+speech:
+  claim_frequency: 0.03
+  accuse_strength: 0.53
+  defense_strength: 0.58
+day:
+  vote_by_public_evidence_only: true

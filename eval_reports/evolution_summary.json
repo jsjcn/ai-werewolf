@@ -1,0 +1,222 @@
+{
+  "generated_version": "v1_20260522111915",
+  "games_per_round": 20,
+  "ab_test": {
+    "baseline": {
+      "games_played": 20,
+      "strategy_version": "v0_baseline",
+      "wolf_win_rate": 0.0,
+      "good_win_rate": 1.0,
+      "win_rate": 1.0,
+      "fallback_rate": 0.0,
+      "illegal_action_rate": 0.0,
+      "score": 1.0
+    },
+    "candidate": {
+      "games_played": 20,
+      "strategy_version": "v1_20260522111915",
+      "wolf_win_rate": 0.0,
+      "good_win_rate": 1.0,
+      "win_rate": 1.0,
+      "fallback_rate": 0.0,
+      "illegal_action_rate": 0.0,
+      "score": 1.0
+    },
+    "promoted": true,
+    "reason": "candidate lowered fallback rate"
+  },
+  "leaderboard": [
+    {
+      "strategy_version": "v0_baseline",
+      "games_played": 20,
+      "wolf_win_rate": 0.0,
+      "good_win_rate": 1.0,
+      "win_rate": 1.0,
+      "fallback_rate": 0.0,
+      "illegal_action_rate": 0.0,
+      "score": 1.0
+    },
+    {
+      "strategy_version": "v1_20260522111915",
+      "games_played": 20,
+      "wolf_win_rate": 0.0,
+      "good_win_rate": 1.0,
+      "win_rate": 1.0,
+      "fallback_rate": 0.0,
+      "illegal_action_rate": 0.0,
+      "score": 1.0
+    }
+  ],
+  "versions": [
+    {
+      "version": "v0_baseline",
+      "parent": null,
+      "promoted": true,
+      "created_at": "2026-05-22T00:00:00Z"
+    },
+    {
+      "version": "v1_20260522090302",
+      "parent": "v0_baseline",
+      "promoted": true,
+      "metrics": {
+        "games_played": 4,
+        "wolf_win_rate": 0.0,
+        "good_win_rate": 1.0,
+        "win_rate": 1.0,
+        "fallback_rate": 0.0,
+        "illegal_action_rate": 0.0,
+        "score": 1.0
+      },
+      "created_at": "2026-05-22T09:03:02.936304+00:00",
+      "promoted_at": "2026-05-22T09:03:03.027932+00:00"
+    },
+    {
+      "version": "v1_20260522090630",
+      "parent": "v0_baseline",
+      "promoted": true,
+      "metrics": {
+        "games_played": 20,
+        "wolf_win_rate": 0.0,
+        "good_win_rate": 1.0,
+        "win_rate": 1.0,
+        "fallback_rate": 0.0,
+        "illegal_action_rate": 0.0,
+        "score": 1.0
+      },
+      "created_at": "2026-05-22T09:06:30.828729+00:00",
+      "promoted_at": "2026-05-22T09:06:31.316438+00:00"
+    },
+    {
+      "version": "v1_20260522090806",
+      "parent": "v0_baseline",
+      "promoted": true,
+      "metrics": {
+        "games_played": 20,
+        "wolf_win_rate": 0.0,
+        "good_win_rate": 1.0,
+        "win_rate": 1.0,
+        "fallback_rate": 0.0,
+        "illegal_action_rate": 0.0,
+        "score": 1.0
+      },
+      "created_at": "2026-05-22T09:08:06.518239+00:00",
+      "promoted_at": "2026-05-22T09:08:07.486501+00:00"
+    },
+    {
+      "version": "v1_20260522091042",
+      "parent": "v0_baseline",
+      "promoted": true,
+      "metrics": {
+        "games_played": 20,
+        "wolf_win_rate": 0.0,
+        "good_win_rate": 1.0,
+        "win_rate": 1.0,
+        "fallback_rate": 0.0,
+        "illegal_action_rate": 0.0,
+        "score": 1.0
+      },
+      "created_at": "2026-05-22T09:10:42.854891+00:00",
+      "promoted_at": "2026-05-22T09:10:43.361848+00:00"
+    },
+    {
+      "version": "v1_20260522091333",
+      "parent": "v0_baseline",
+      "promoted": true,
+      "metrics": {
+        "games_played": 20,
+        "wolf_win_rate": 0.0,
+        "good_win_rate": 1.0,
+        "win_rate": 1.0,
+        "fallback_rate": 0.0,
+        "illegal_action_rate": 0.0,
+        "score": 1.0
+      },
+      "created_at": "2026-05-22T09:13:33.259102+00:00",
+      "promoted_at": "2026-05-22T09:13:33.741091+00:00"
+    },
+    {
+      "version": "v1_20260522091620",
+      "parent": "v0_baseline",
+      "promoted": true,
+      "metrics": {
+        "games_played": 20,
+        "wolf_win_rate": 0.0,
+        "good_win_rate": 1.0,
+        "win_rate": 1.0,
+        "fallback_rate": 0.0,
+        "illegal_action_rate": 0.0,
+        "score": 1.0
+      },
+      "created_at": "2026-05-22T09:16:20.830433+00:00",
+      "promoted_at": "2026-05-22T09:16:21.327150+00:00"
+    },
+    {
+      "version": "v1_20260522093216",
+      "parent": "v0_baseline",
+      "promoted": true,
+      "metrics": {
+        "games_played": 4,
+        "strategy_version": "v0_baseline",
+        "wolf_win_rate": 0.0,
+        "good_win_rate": 1.0,
+        "win_rate": 1.0,
+        "fallback_rate": 0.0,
+        "illegal_action_rate": 0.0,
+        "score": 1.0
+      },
+      "created_at": "2026-05-22T09:32:16.817553+00:00",
+      "promoted_at": "2026-05-22T09:32:17.259489+00:00"
+    },
+    {
+      "version": "v1_20260522093235",
+      "parent": "v0_baseline",
+      "promoted": true,
+      "metrics": {
+        "games_played": 20,
+        "strategy_version": "v0_baseline",
+        "wolf_win_rate": 0.0,
+        "good_win_rate": 1.0,
+        "win_rate": 1.0,
+        "fallback_rate": 0.0,
+        "illegal_action_rate": 0.0,
+        "score": 1.0
+      },
+      "created_at": "2026-05-22T09:32:35.310552+00:00",
+      "promoted_at": "2026-05-22T09:32:37.793271+00:00"
+    },
+    {
+      "version": "v1_20260522111852",
+      "parent": "v0_baseline",
+      "promoted": true,
+      "metrics": {
+        "games_played": 4,
+        "strategy_version": "v0_baseline",
+        "wolf_win_rate": 0.0,
+        "good_win_rate": 1.0,
+        "win_rate": 1.0,
+        "fallback_rate": 0.0,
+        "illegal_action_rate": 0.0,
+        "score": 1.0
+      },
+      "created_at": "2026-05-22T11:18:52.124615+00:00",
+      "promoted_at": "2026-05-22T11:18:52.589228+00:00"
+    },
+    {
+      "version": "v1_20260522111915",
+      "parent": "v0_baseline",
+      "promoted": true,
+      "metrics": {
+        "games_played": 20,
+        "strategy_version": "v0_baseline",
+        "wolf_win_rate": 0.0,
+        "good_win_rate": 1.0,
+        "win_rate": 1.0,
+        "fallback_rate": 0.0,
+        "illegal_action_rate": 0.0,
+        "score": 1.0
+      },
+      "created_at": "2026-05-22T11:19:15.680069+00:00",
+      "promoted_at": "2026-05-22T11:19:17.923798+00:00"
+    }
+  ]
+}

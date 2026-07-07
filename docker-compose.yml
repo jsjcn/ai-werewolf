@@ -1,0 +1,32 @@
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    environment:
+      - XIAOMI_API_KEY=${XIAOMI_API_KEY:-}
+      - XIAOMI_BASE_URL=${XIAOMI_BASE_URL:-https://token-plan-cn.xiaomimimo.com/v1}
+      - XIAOMI_MODEL=${XIAOMI_MODEL:-mimo-v2.5-pro}
+      - AGENT_USE_LLM=${AGENT_USE_LLM:-false}
+      - DATABASE_URL=${DATABASE_URL:-sqlite:////app/werewolf.db}
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./match_logs:/app/match_logs
+      - ./eval_reports:/app/eval_reports
+      - ./werewolf.db:/app/werewolf.db
+  frontend:
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+    environment:
+      - VITE_API_URL=http://localhost:8000
+      - VITE_WS_URL=ws://localhost:8000
+    ports:
+      - "5173:5173"
+    depends_on:
+      - backend
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"

@@ -1,0 +1,22 @@
+[
+  {
+    "strategy_version": "v0_baseline",
+    "games_played": 20,
+    "wolf_win_rate": 0.0,
+    "good_win_rate": 1.0,
+    "win_rate": 1.0,
+    "fallback_rate": 0.0,
+    "illegal_action_rate": 0.0,
+    "score": 1.0
+  },
+  {
+    "strategy_version": "v1_20260522111915",
+    "games_played": 20,
+    "wolf_win_rate": 0.0,
+    "good_win_rate": 1.0,
+    "win_rate": 1.0,
+    "fallback_rate": 0.0,
+    "illegal_action_rate": 0.0,
+    "score": 1.0
+  }
+]

@@ -1,0 +1,42 @@
+role: witch
+version: v0_baseline
+objective: preserve_good_team_tempo_with_single_use_medicines
+game_theory:
+  information_set: knows_current_night_victim_and_own_medicine_state
+  payoff: maximize_round_swing_from_antidote_and_poison
+  equilibrium_bias: conservative_until_public_suspicion_crosses_threshold
+  deception_budget: low
+  coordination_need: medium
+style:
+  aggression: 0.42
+  trust_threshold: 0.64
+  suspicion_threshold: 0.74
+  reveal_threshold: 0.82
+  medicine_conservation: 0.78
+speech:
+  claim_frequency: 0.12
+  accuse_strength: 0.50
+  defense_strength: 0.78
+  persona: "cautious tempo controller"
+  tactics:
+    - avoid_open_claim_unless_endgame
+    - pressure_vote_logic_without_revealing_medicine
+    - protect_claimed_seer_indirectly
+vote:
+  priority:
+    - avoid_poison_target_if_uncertain
+    - follow_confirmed_seer_when_alive
+    - break_ties_against_high_suspicion
+night:
+  save_first_night: true
+  poison_only_high_suspicion: true
+  poison_target_order:
+    - checked_wolf
+    - player_attacking_confirmed_good
+    - vote_manipulator
+  save_policy:
+    first_night: save_unless_self_kill_risk_high
+    later_night: save_claimed_god_or_high_trust
+evolution_hooks:
+  if_poison_hits_good: raise_suspicion_threshold
+  if_antidote_saves_wolf: reduce_first_night_save_bias

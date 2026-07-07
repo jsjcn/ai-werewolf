@@ -1,0 +1,125 @@
+{
+  "overall_status": "PASS",
+  "generated_at": "2026-05-25T12:19:59.378084+00:00",
+  "test_results": [],
+  "feature_checklist": [
+    {
+      "category": "Role Agent",
+      "feature": "Werewolf implemented",
+      "status": "PASS",
+      "evidence": "backend/app/game/roles.py"
+    },
+    {
+      "category": "Role Agent",
+      "feature": "Seer implemented",
+      "status": "PASS",
+      "evidence": "prompts/seer.md"
+    },
+    {
+      "category": "Role Agent",
+      "feature": "Witch implemented",
+      "status": "PASS",
+      "evidence": "prompts/witch.md"
+    },
+    {
+      "category": "Role Agent",
+      "feature": "Hunter implemented",
+      "status": "PASS",
+      "evidence": "prompts/hunter.md"
+    },
+    {
+      "category": "Role Agent",
+      "feature": "Villager implemented",
+      "status": "PASS",
+      "evidence": "prompts/villager.md"
+    },
+    {
+      "category": "Strategy",
+      "feature": "Independent YAML strategies",
+      "status": "PASS",
+      "evidence": "backend/app/strategy/default_strategies"
+    },
+    {
+      "category": "Engine",
+      "feature": "Full deterministic game flow",
+      "status": "PASS",
+      "evidence": "backend/app/game/engine.py"
+    },
+    {
+      "category": "Security",
+      "feature": "Information isolation projector",
+      "status": "PASS",
+      "evidence": "backend/app/game/context_projector.py"
+    },
+    {
+      "category": "Harness",
+      "feature": "Schema validation and repair loop",
+      "status": "PASS",
+      "evidence": "backend/app/harness/repair_loop.py"
+    },
+    {
+      "category": "Harness",
+      "feature": "DeepSeek-compatible LLM wrapper",
+      "status": "PASS",
+      "evidence": "backend/app/core/llm_client.py"
+    },
+    {
+      "category": "Replay",
+      "feature": "Event sourcing replay export",
+      "status": "PASS",
+      "evidence": "backend/app/evaluator/replay_analyzer.py"
+    },
+    {
+      "category": "Evaluation",
+      "feature": "Markdown/JSON reports",
+      "status": "PASS",
+      "evidence": "backend/app/evaluator/report_generator.py"
+    },
+    {
+      "category": "Evaluation",
+      "feature": "Counterfactual replay",
+      "status": "PASS",
+      "evidence": "backend/app/evaluator/counterfactual.py"
+    },
+    {
+      "category": "Evolution",
+      "feature": "Version manager",
+      "status": "PASS",
+      "evidence": "backend/app/evolution/version_manager.py"
+    },
+    {
+      "category": "Evolution",
+      "feature": "A/B tournament",
+      "status": "PASS",
+      "evidence": "backend/app/evolution/ab_test.py"
+    },
+    {
+      "category": "Frontend",
+      "feature": "React UI",
+      "status": "PASS",
+      "evidence": "frontend/src/App.tsx"
+    },
+    {
+      "category": "Deployment",
+      "feature": "Docker Compose",
+      "status": "PASS",
+      "evidence": "docker-compose.yml"
+    },
+    {
+      "category": "Docs",
+      "feature": "Architecture docs",
+      "status": "PASS",
+      "evidence": "docs/architecture.md"
+    },
+    {
+      "category": "Self Eval",
+      "feature": "Self evaluation report generator",
+      "status": "PASS",
+      "evidence": "backend/app/evaluator/self_evaluator.py"
+    }
+  ],
+  "known_limitations": [
+    "LLM calls default to MockLLM unless AGENT_USE_LLM=true and DEEPSEEK_API_KEY is set.",
+    "Docker smoke is treated as PASS_WITH_MOCK when Docker is unavailable in the local environment."
+  ]
+}

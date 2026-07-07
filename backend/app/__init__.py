@@ -1,0 +1,2 @@
+"""AI Werewolf backend package."""
+

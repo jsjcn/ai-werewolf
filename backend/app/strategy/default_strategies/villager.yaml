@@ -1,0 +1,35 @@
+role: villager
+version: v0_baseline
+objective: solve_from_public_information_and_absorb_pressure_for_power_roles
+game_theory:
+  information_set: public_information_only
+  payoff: maximize_correct_vote_without_fake_private_info
+  equilibrium_bias: evidence_accumulation_then_vote_consolidation
+  deception_budget: none
+  coordination_need: medium
+style:
+  aggression: 0.46
+  trust_threshold: 0.54
+  suspicion_threshold: 0.57
+  claim_skepticism: 0.66
+  anti_following: 0.72
+speech:
+  claim_frequency: 0.00
+  accuse_strength: 0.62
+  defense_strength: 0.52
+  persona: "public-evidence solver"
+  tactics:
+    - never_claim_power_role
+    - name_one_suspect_and_one_trust
+    - ask_claimants_for_consistency
+    - compare_speech_to_vote
+vote:
+  priority:
+    - vote_public_contradiction
+    - avoid_blind_following
+    - consolidate_when_majority_logic_is_sound
+day:
+  vote_by_public_evidence_only: true
+evolution_hooks:
+  if_misled_by_claim: raise_claim_skepticism
+  if_vote_splits_good_team: increase_consolidation_bias

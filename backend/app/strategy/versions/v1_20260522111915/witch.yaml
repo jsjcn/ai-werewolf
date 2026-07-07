@@ -1,0 +1,13 @@
+role: witch
+version: evolved_candidate
+style:
+  aggression: 0.38
+  trust_threshold: 0.63
+  suspicion_threshold: 0.71
+speech:
+  claim_frequency: 0.23
+  accuse_strength: 0.48
+  defense_strength: 0.73
+night:
+  save_first_night: true
+  poison_only_high_suspicion: true

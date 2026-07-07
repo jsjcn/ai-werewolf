@@ -1,0 +1,1895 @@
+{
+  "player_id": 4,
+  "player_name": "P4",
+  "day": 2,
+  "phase": "speech",
+  "action_type": "speech",
+  "messages": [
+    {
+      "role": "system",
+      "content": "你是狼人杀的公开发言/公开理由生成器。这是一个强隔离通道：你没有任何隐藏身份、队友或私有计划。你只能把已经批准的公开动作表达成自然中文。"
+    },
+    {
+      "role": "user",
+      "content": "{\"preferred_action\": \"speech\", \"public_strategy\": {\"speech\": {\"persona_name\": \"唐栀雨\", \"persona_nickname\": \"旧书签\", \"speaking_style\": [\"细节丰富\", \"语气柔软\", \"结论不急但很准\"], \"signature_phrases\": [\"我记得你刚才不是这么说的\", \"这个细节有点硌手\", \"我先不把话说死\"], \"table_habits\": [\"喜欢对照原话\", \"会保留一两个备选狼坑\", \"不轻易被情绪带跑\"], \"public_image\": \"温柔、慢热，发言会引用别人原话，擅长从细节里找不自然。\"}, \"roleplay\": {\"mode\": \"public_expression_only\", \"virtual_player\": {\"name\": \"唐栀雨\", \"nickname\": \"旧书签\", \"age\": 29, \"occupation\": \"独立书店店主\", \"public_image\": \"温柔、慢热，发言会引用别人原话，擅长从细节里找不自然。\", \"speaking_style\": [\"细节丰富\", \"语气柔软\", \"结论不急但很准\"], \"signature_phrases\": [\"我记得你刚才不是这么说的\", \"这个细节有点硌手\", \"我先不把话说死\"], \"table_habits\": [\"喜欢对照原话\", \"会保留一两个备选狼坑\", \"不轻易被情绪带跑\"], \"avatar_hint\": \"米白围巾、旧书、雨伞\"}}, \"declassified_facts\": {\"self_player_id\": 4, \"own_claimable_role\": null}}, \"public_observation\": {\"game_id\": \"522a8447-c374-47f5-8a3f-5913fab3ed3a\", \"day\": 2, \"phase\": \"speech\", \"alive_players\": [{\"id\": 1, \"seat\": 1, \"name\": \"P1\", \"alive\": true, \"is_human\": false, \"claim\": null, \"vote_target\": 6}, {\"id\": 4, \"seat\": 4, \"name\": \"P4\", \"alive\": true, \"is_human\": false, \"claim\": null, \"vote_target\": 6}, {\"id\": 5, \"seat\": 5, \"name\": \"P5\", \"alive\": true, \"is_human\": false, \"claim\": null, \"vote_target\": 6}], \"dead_players_public\": [{\"id\": 2, \"seat\": 2, \"name\": \"P2\", \"alive\": false, \"is_human\": false, \"claim\": null, \"vote_target\": 6}, {\"id\": 3, \"seat\": 3, \"name\": \"P3\", \"alive\": false, \"is_human\": false, \"claim\": null, \"vote_target\": 6}, {\"id\": 6, \"seat\": 6, \"name\": \"P6\", \"alive\": false, \"is_human\": false, \"claim\": null, \"vote_target\": 5}], \"public_speeches\": [{\"day\": 1, \"player_id\": 5, \"speech\": \"P5（韩峥·拳馆老韩）: 别躲拳。我更关注场上的发言逻辑，P6 的位置需要重点观察。会保护自己认定的好人 别把推测说成确定信息。\", \"public_reason\": \"第一天平安夜，需要通过发言观察行为逻辑。P6 在后置位，可能掌握更多信息，需要重点观察其发言是否回避问题或强行站边。保护我认定的好人，但反对将推测说成确定信息。\"}, {\"day\": 1, \"player_id\": 6, \"speech\": \"P6（周棠·棠姨）: 这话我听着不踏实。我是按公开信息打，记谁给谁递过话。。目前 P5 的狼面最高，因为他的发言和投票没有形成稳定链条。\", \"public_reason\": \"第一天平安夜，场上信息不多。P5（韩峥）上一轮发言点我需要重点观察，但他的发言逻辑本身缺乏支撑，没有形成可以验证的链条。我作为后置位，需要回应这个指向并观察他的反应。目前公开信息里，P5是唯一发言且未形成稳定逻辑线的人，所以怀疑度最高。\"}, {\"day\": 1, \"player_id\": 1, \"speech\": \"P1（沈砚舟·冷茶）: 我先把账摊开。目前场上发言两位。P5（韩峥）：点P6位置要观察。P6（周棠）：反指P5狼面最高，理由是发言没形成链条。我作为前置位，先复述这个链条。我摊牌给硬信息，P3 是狼人。这不是直觉，是我的查验结果；接下来请围绕这个结果回看 P6 的站边。P6质疑P5，但没给新信息。P5点P6，逻辑单薄。别急着归票，先看链条。今天出P3。\", \"public_reason\": \"第一天平安夜，我作为前置位发言。复述P5和P6的发言焦点：P5点P6观察，P6反指P5。我作为查验者，给出硬信息P3是狼人。要求后续发言围绕这个查验结果，回看P5和P6的站边逻辑。\"}, {\"day\": 1, \"player_id\": 2, \"speech\": \"P2（许明澜·夜班主持）: 我听到一个停顿。我是按公开信息打，记住每个人被追问时的第一句话。。目前 P6 的狼面最高，因为他的发言和投票没有形成稳定链条。\", \"public_reason\": \"第一天平安夜，场上信息不多。P1（沈砚舟）给出了查验P3是狼人的硬信息，并要求后续发言围绕这个结果回看P5和P6的站边。P5（韩峥）前置位点P6观察，但逻辑单薄。P6（周棠）反指P5狼面最高，理由是发言没形成链条。我作为后置位，需要回应P1的查验，并观察P6对P1硬信息的反应。P6的发言聚焦于P5，但回避了P1查验结果带来的信息压力，其站边和逻辑链条存在断裂，所以目前怀疑度最高。\"}, {\"day\": 1, \"player_id\": 3, \"speech\": \"P3（林昭白·手术灯）: 先处理高危点。我先按风险分诊式推理拆一下，P6 的票型和发言节奏不在一条线上。会主动给出优先级 这一轮我不会把话说满，但会先把 P6 放进第一狼坑。 如果有人跳信息位，我会看他的验人链和投票链能不能互相咬合，不吃单边归票。\", \"public_reason\": \"公开发言给出票型和怀疑对象\"}, {\"day\": 1, \"player_id\": 4, \"speech\": \"P4（唐栀雨·旧书签）: 我翻了翻前面的发言记录，有个细节有点硌手。P5（韩峥）最初点P6观察，P6（周棠）立刻反指P5狼面最高，理由是发言没形成链条。我记得P6原话是‘按公开信息打，记谁给谁递过话’，但接下来的指认其实没引用任何具体递话细节，这个逻辑断点让我停了一下。P1（沈砚舟）跳查验给P3，要求大家回看P5和P6的站边，P2（许明澜）也点P6狼面最高。P3（林昭白）作为被查杀的焦点，发言重点放在P6身上，说‘票型和发言节奏不在一条线上’。\", \"public_reason\": \"第一天平安夜，场上出现P1的查验指认P3为狼。我需要对照每位玩家的发言原话和逻辑链条。P6在P5点其观察后立刻反指，但理由笼统；P1给硬信息后，P6继续回避对查验的回应；P3作为被查杀者，不自证而是转移焦点到P6。这些细节构成我当前怀疑的基础：P3第一狼坑，P6备选。\"}], \"public_votes\": [{\"day\": 1, \"voter_id\": 1, \"target_id\": 6, \"public_reason\": \"我先把账摊开。我跳了预言家，给P3发查杀。发言圈一圈下来，P3作为焦点，不自证，转火P6。P2、P4也点P6。P6的发言有断链：他说‘记谁给谁递过话’，但没举出任何具体细节。P1（我）给硬信息后，P6没回应查验压力，继续打P5。这个逻辑链条对不上。今天出P6，看清他的身份。\"}, {\"day\": 1, \"voter_id\": 2, \"target_id\": 6, \"public_reason\": \"P1给了查验P3的硬信息，但P3作为焦点，没有自证，反而转火P6，这不符合好人的行为逻辑。P6在发言中声称‘按公开信息打，记谁给谁递过话’，但随后对P5的指认没有引用任何具体细节，这个逻辑断点让他的发言链条显得不完整。P1查验后，P6继续回避对查验的回应，坚持打P5，这种回避查验压力的行为加深了我的怀疑。今天出P6，可以看清他的身份，并帮助验证P1查验的真伪。\"}, {\"day\": 1, \"voter_id\": 3, \"target_id\": 6, \"public_reason\": \"这个症状不对，我投给 P6：按风险分诊式推理看，他的公开行为最可疑。P6在发言中声称‘按公开信息打，记谁给谁递过话’，但随后的指认并没有引用任何具体细节，这是明显的逻辑断链。P1给出查验硬信息后，P6没有回应查验压力，继续打P5，这种回避行为在风险评估里属于高危信号。P2和P1的投票也指向P6，票型集中。今天出P6，能看清他的身份，也能验证P1查验的真伪。\"}, {\"day\": 1, \"voter_id\": 4, \"target_id\": 6, \"public_reason\": \"我翻了翻发言记录，这个细节有点硌手。P6（周棠）原话是‘按公开信息打，记谁给谁递过话’，但接下来指认P5时，没有引用任何具体的递话细节，这个逻辑断点让我停了一下。P1跳查验给P3后，P6的发言继续聚焦P5，没有回应查验带来的信息压力。P3作为被查杀焦点，发言也是转火P6，而不是自证。对照票型，P1、P2、P3都投了P6，票型集中。今天出P6，可以看清他的身份，也方便明天盘P1查验的真伪。我先不把话说死，但这个链条需要今天拆一拆。\"}, {\"day\": 1, \"voter_id\": 5, \"target_id\": 6, \"public_reason\": \"正面给答案，我投给 P6：按对抗压力测试看，他的公开行为最可疑。P6说‘记谁给谁递过话’，但指认我时没举出任何具体细节，这是虚招。P1跳查验给P3后，P6不回应查验压力，继续打我，这躲拳躲得太明显。票型已经集中，今天必须看清他的身份。\"}, {\"day\": 1, \"voter_id\": 6, \"target_id\": 5, \"public_reason\": \"谁给谁递了台阶，我投给 P5：按关系网推理看，他的公开行为最可疑。P5一开始就点我需要重点观察，但他自己说‘别把推测说成确定信息’，可他自己对我的指认就是推测，没给具体链条。P1跳查验给P3后，P5跟着大家投我，没提查验的真伪，也没追问P3，这递台阶的味儿太明显了。票型已经集中，今天看清他的身份，明天再盘P1的查验。\"}], \"public_claims\": [], \"announced_deaths\": [2, 3], \"current_speaker\": 4, \"available_public_actions\": [\"speech\", \"vote\"], \"public_timeline\": [{\"id\": \"0ff6dd99-059c-4d28-9e38-bfef89e868e8\", \"day\": 0, \"phase\": \"setup\", \"event_type\": \"game_created\", \"actor_id\": null, \"target_id\": null, \"public_payload\": {\"num_players\": 6}}, {\"id\": \"c1c1f700-0105-4643-8879-5a8c02a6810a\", \"day\": 1, \"phase\": \"night_start\", \"event_type\": \"phase_changed\", \"actor_id\": null, \"target_id\": null, \"public_payload\": {\"phase\": \"night_start\"}}, {\"id\": \"f7cfdc41-6e59-4325-b236-fa1dc603a789\", \"day\": 1, \"phase\": \"werewolf_kill\", \"event_type\": \"phase_changed\", \"actor_id\": null, \"target_id\": null, \"public_payload\": {\"phase\": \"werewolf_kill\"}}, {\"id\": \"980ae681-45ed-4e42-93f9-0b7e9b6344ed\", \"day\": 1, \"phase\": \"werewolf_kill\", \"event_type\": \"night_kill_selected\", \"actor_id\": null, \"target_id\": null, \"public_payload\": {\"night_action\": \"resolved_hidden\"}}, {\"id\": \"86f2c192-1114-4ad2-8e64-bfe0801721b5\", \"day\": 1, \"phase\": \"seer_check\", \"event_type\": \"phase_changed\", \"actor_id\": null, \"target_id\": null, \"public_payload\": {\"phase\": \"seer_check\"}}, {\"id\": \"4a1949f3-d698-4fa1-8b77-3714b193cf32\", \"day\": 1, \"phase\": \"seer_check\", \"event_type\": \"seer_checked\", \"actor_id\": null, \"target_id\": null, \"public_payload\": {\"night_action\": \"seer_check_hidden\"}}, {\"id\": \"31f1cf3e-3ca4-4745-9e72-321093117ec4\", \"day\": 1, \"phase\": \"witch_action\", \"event_type\": \"phase_changed\", \"actor_id\": null, \"target_id\": null, \"public_payload\": {\"phase\": \"witch_action\"}}, {\"id\": \"24686dde-d7c7-4214-bb4e-5dbcf00de18b\", \"day\": 1, \"phase\": \"witch_action\", \"event_type\": \"witch_used_medicine\", \"actor_id\": null, \"target_id\": null, \"public_payload\": {\"night_action\": \"witch_action_hidden\"}}, {\"id\": \"ceaefd3c-b175-45e4-b12c-4255cd2679d6\", \"day\": 1, \"phase\": \"night_resolution\", \"event_type\": \"phase_changed\", \"actor_id\": null, \"target_id\": null, \"public_payload\": {\"phase\": \"night_resolution\"}}, {\"id\": \"fe1de35b-f0bc-4dd3-929b-0c1f59e35bfe\", \"day\": 1, \"phase\": \"win_check\", \"event_type\": \"phase_changed\", \"actor_id\": null, \"target_id\": null, \"public_payload\": {\"phase\": \"win_check\"}}, {\"id\": \"57f3bb0c-af13-4e24-8344-be47be274f25\", \"day\": 1, \"phase\": \"day_announcement\", \"event_type\": \"phase_changed\", \"actor_id\": null, \"target_id\": null, \"public_payload\": {\"phase\": \"day_announcement\"}}, {\"id\": \"1df88104-55e4-4844-a360-288e810579ca\", \"day\": 1, \"phase\": \"day_announcement\", \"event_type\": \"day_announced\", \"actor_id\": null, \"target_id\": null, \"public_payload\": {\"announced_deaths\": []}}, {\"id\": \"30b55798-d68f-4267-994d-099097e04d11\", \"day\": 1, \"phase\": \"speech\", \"event_type\": \"phase_changed\", \"actor_id\": null, \"target_id\": null, \"public_payload\": {\"phase\": \"speech\"}}, {\"id\": \"5f4c1ea7-e4e8-4a0c-b912-1399e943da23\", \"day\": 1, \"phase\": \"speech\", \"event_type\": \"speech_added\", \"actor_id\": 5, \"target_id\": null, \"public_payload\": {\"day\": 1, \"player_id\": 5, \"speech\": \"P5（韩峥·拳馆老韩）: 别躲拳。我更关注场上的发言逻辑，P6 的位置需要重点观察。会保护自己认定的好人 别把推测说成确定信息。\", \"public_reason\": \"第一天平安夜，需要通过发言观察行为逻辑。P6 在后置位，可能掌握更多信息，需要重点观察其发言是否回避问题或强行站边。保护我认定的好人，但反对将推测说成确定信息。\"}}, {\"id\": \"97260a9b-f8d2-480b-a375-827143546ad0\", \"day\": 1, \"phase\": \"speech\", \"event_type\": \"speech_added\", \"actor_id\": 6, \"target_id\": null, \"public_payload\": {\"day\": 1, \"player_id\": 6, \"speech\": \"P6（周棠·棠姨）: 这话我听着不踏实。我是按公开信息打，记谁给谁递过话。。目前 P5 的狼面最高，因为他的发言和投票没有形成稳定链条。\", \"public_reason\": \"第一天平安夜，场上信息不多。P5（韩峥）上一轮发言点我需要重点观察，但他的发言逻辑本身缺乏支撑，没有形成可以验证的链条。我作为后置位，需要回应这个指向并观察他的反应。目前公开信息里，P5是唯一发言且未形成稳定逻辑线的人，所以怀疑度最高。\"}}, {\"id\": \"6d2af660-e045-41d8-826b-88acf4a373c6\", \"day\": 1, \"phase\": \"speech\", \"event_type\": \"speech_added\", \"actor_id\": 1, \"target_id\": null, \"public_payload\": {\"day\": 1, \"player_id\": 1, \"speech\": \"P1（沈砚舟·冷茶）: 我先把账摊开。目前场上发言两位。P5（韩峥）：点P6位置要观察。P6（周棠）：反指P5狼面最高，理由是发言没形成链条。我作为前置位，先复述这个链条。我摊牌给硬信息，P3 是狼人。这不是直觉，是我的查验结果；接下来请围绕这个结果回看 P6 的站边。P6质疑P5，但没给新信息。P5点P6，逻辑单薄。别急着归票，先看链条。今天出P3。\", \"public_reason\": \"第一天平安夜，我作为前置位发言。复述P5和P6的发言焦点：P5点P6观察，P6反指P5。我作为查验者，给出硬信息P3是狼人。要求后续发言围绕这个查验结果，回看P5和P6的站边逻辑。\"}}, {\"id\": \"17486ab3-95ba-43ea-bf3c-41776202f068\", \"day\": 1, \"phase\": \"speech\", \"event_type\": \"speech_added\", \"actor_id\": 2, \"target_id\": null, \"public_payload\": {\"day\": 1, \"player_id\": 2, \"speech\": \"P2（许明澜·夜班主持）: 我听到一个停顿。我是按公开信息打，记住每个人被追问时的第一句话。。目前 P6 的狼面最高，因为他的发言和投票没有形成稳定链条。\", \"public_reason\": \"第一天平安夜，场上信息不多。P1（沈砚舟）给出了查验P3是狼人的硬信息，并要求后续发言围绕这个结果回看P5和P6的站边。P5（韩峥）前置位点P6观察，但逻辑单薄。P6（周棠）反指P5狼面最高，理由是发言没形成链条。我作为后置位，需要回应P1的查验，并观察P6对P1硬信息的反应。P6的发言聚焦于P5，但回避了P1查验结果带来的信息压力，其站边和逻辑链条存在断裂，所以目前怀疑度最高。\"}}, {\"id\": \"7c0740fb-1fcd-455d-adb3-d44e53d9e6fa\", \"day\": 1, \"phase\": \"speech\", \"event_type\": \"speech_added\", \"actor_id\": 3, \"target_id\": null, \"public_payload\": {\"day\": 1, \"player_id\": 3, \"speech\": \"P3（林昭白·手术灯）: 先处理高危点。我先按风险分诊式推理拆一下，P6 的票型和发言节奏不在一条线上。会主动给出优先级 这一轮我不会把话说满，但会先把 P6 放进第一狼坑。 如果有人跳信息位，我会看他的验人链和投票链能不能互相咬合，不吃单边归票。\", \"public_reason\": \"公开发言给出票型和怀疑对象\"}}, {\"id\": \"740ee3d4-4b4d-4162-af4d-e84df7cbb2f7\", \"day\": 1, \"phase\": \"speech\", \"event_type\": \"speech_added\", \"actor_id\": 4, \"target_id\": null, \"public_payload\": {\"day\": 1, \"player_id\": 4, \"speech\": \"P4（唐栀雨·旧书签）: 我翻了翻前面的发言记录，有个细节有点硌手。P5（韩峥）最初点P6观察，P6（周棠）立刻反指P5狼面最高，理由是发言没形成链条。我记得P6原话是‘按公开信息打，记谁给谁递过话’，但接下来的指认其实没引用任何具体递话细节，这个逻辑断点让我停了一下。P1（沈砚舟）跳查验给P3，要求大家回看P5和P6的站边，P2（许明澜）也点P6狼面最高。P3（林昭白）作为被查杀的焦点，发言重点放在P6身上，说‘票型和发言节奏不在一条线上’。\", \"public_reason\": \"第一天平安夜，场上出现P1的查验指认P3为狼。我需要对照每位玩家的发言原话和逻辑链条。P6在P5点其观察后立刻反指，但理由笼统；P1给硬信息后，P6继续回避对查验的回应；P3作为被查杀者，不自证而是转移焦点到P6。这些细节构成我当前怀疑的基础：P3第一狼坑，P6备选。\"}}, {\"id\": \"43ed7190-462a-4873-94d2-feb7c809c8b7\", \"day\": 1, \"phase\": \"vote\", \"event_type\": \"phase_changed\", \"actor_id\": null, \"target_id\": null, \"public_payload\": {\"phase\": \"vote\"}}, {\"id\": \"cb4f87c8-2b85-4cf7-988f-ae9c97cd38f3\", \"day\": 1, \"phase\": \"vote\", \"event_type\": \"vote_cast\", \"actor_id\": 1, \"target_id\": 6, \"public_payload\": {\"day\": 1, \"voter_id\": 1, \"target_id\": 6, \"public_reason\": \"我先把账摊开。我跳了预言家，给P3发查杀。发言圈一圈下来，P3作为焦点，不自证，转火P6。P2、P4也点P6。P6的发言有断链：他说‘记谁给谁递过话’，但没举出任何具体细节。P1（我）给硬信息后，P6没回应查验压力，继续打P5。这个逻辑链条对不上。今天出P6，看清他的身份。\"}}, {\"id\": \"fb57983d-ae0b-4694-89e1-b35937713a3d\", \"day\": 1, \"phase\": \"vote\", \"event_type\": \"vote_cast\", \"actor_id\": 2, \"target_id\": 6, \"public_payload\": {\"day\": 1, \"voter_id\": 2, \"target_id\": 6, \"public_reason\": \"P1给了查验P3的硬信息，但P3作为焦点，没有自证，反而转火P6，这不符合好人的行为逻辑。P6在发言中声称‘按公开信息打，记谁给谁递过话’，但随后对P5的指认没有引用任何具体细节，这个逻辑断点让他的发言链条显得不完整。P1查验后，P6继续回避对查验的回应，坚持打P5，这种回避查验压力的行为加深了我的怀疑。今天出P6，可以看清他的身份，并帮助验证P1查验的真伪。\"}}, {\"id\": \"24c852a2-15f5-4111-b9a0-ada3aeac17d0\", \"day\": 1, \"phase\": \"vote\", \"event_type\": \"vote_cast\", \"actor_id\": 3, \"target_id\": 6, \"public_payload\": {\"day\": 1, \"voter_id\": 3, \"target_id\": 6, \"public_reason\": \"这个症状不对，我投给 P6：按风险分诊式推理看，他的公开行为最可疑。P6在发言中声称‘按公开信息打，记谁给谁递过话’，但随后的指认并没有引用任何具体细节，这是明显的逻辑断链。P1给出查验硬信息后，P6没有回应查验压力，继续打P5，这种回避行为在风险评估里属于高危信号。P2和P1的投票也指向P6，票型集中。今天出P6，能看清他的身份，也能验证P1查验的真伪。\"}}, {\"id\": \"06163e6c-8a13-4e5c-8a71-f9ec9fbfa109\", \"day\": 1, \"phase\": \"vote\", \"event_type\": \"vote_cast\", \"actor_id\": 4, \"target_id\": 6, \"public_payload\": {\"day\": 1, \"voter_id\": 4, \"target_id\": 6, \"public_reason\": \"我翻了翻发言记录，这个细节有点硌手。P6（周棠）原话是‘按公开信息打，记谁给谁递过话’，但接下来指认P5时，没有引用任何具体的递话细节，这个逻辑断点让我停了一下。P1跳查验给P3后，P6的发言继续聚焦P5，没有回应查验带来的信息压力。P3作为被查杀焦点，发言也是转火P6，而不是自证。对照票型，P1、P2、P3都投了P6，票型集中。今天出P6，可以看清他的身份，也方便明天盘P1查验的真伪。我先不把话说死，但这个链条需要今天拆一拆。\"}}, {\"id\": \"f8630d65-3b48-42d8-9a1b-16728db19818\", \"day\": 1, \"phase\": \"vote\", \"event_type\": \"vote_cast\", \"actor_id\": 5, \"target_id\": 6, \"public_payload\": {\"day\": 1, \"voter_id\": 5, \"target_id\": 6, \"public_reason\": \"正面给答案，我投给 P6：按对抗压力测试看，他的公开行为最可疑。P6说‘记谁给谁递过话’，但指认我时没举出任何具体细节，这是虚招。P1跳查验给P3后，P6不回应查验压力，继续打我，这躲拳躲得太明显。票型已经集中，今天必须看清他的身份。\"}}, {\"id\": \"f815aba9-305c-4582-bd23-1d3d54184fc6\", \"day\": 1, \"phase\": \"vote\", \"event_type\": \"vote_cast\", \"actor_id\": 6, \"target_id\": 5, \"public_payload\": {\"day\": 1, \"voter_id\": 6, \"target_id\": 5, \"public_reason\": \"谁给谁递了台阶，我投给 P5：按关系网推理看，他的公开行为最可疑。P5一开始就点我需要重点观察，但他自己说‘别把推测说成确定信息’，可他自己对我的指认就是推测，没给具体链条。P1跳查验给P3后，P5跟着大家投我，没提查验的真伪，也没追问P3，这递台阶的味儿太明显了。票型已经集中，今天看清他的身份，明天再盘P1的查验。\"}}, {\"id\": \"a18c970b-3d34-4616-9254-1d70215502ba\", \"day\": 1, \"phase\": \"exile_resolution\", \"event_type\": \"phase_changed\", \"actor_id\": null, \"target_id\": null, \"public_payload\": {\"phase\": \"exile_resolution\"}}, {\"id\": \"c8989e6f-b1ee-4155-a946-1c8b5ad7b0e0\", \"day\": 1, \"phase\": \"exile_resolution\", \"event_type\": \"player_died\", \"actor_id\": null, \"target_id\": 6, \"public_payload\": {\"target_id\": 6, \"reason\": \"exile\"}}, {\"id\": \"880edcb8-5aeb-46c5-8ff5-52df7a647c4b\", \"day\": 1, \"phase\": \"exile_resolution\", \"event_type\": \"player_exiled\", \"actor_id\": null, \"target_id\": 6, \"public_payload\": {\"target_id\": 6}}, {\"id\": \"c0bba6ed-29f6-4bc7-9dc2-9d3cc6064b91\", \"day\": 1, \"phase\": \"last_words\", \"event_type\": \"phase_changed\", \"actor_id\": null, \"target_id\": null, \"public_payload\": {\"phase\": \"last_words\"}}, {\"id\": \"1c833c5f-6946-4a07-b3ca-f12683e8e749\", \"day\": 1, \"phase\": \"last_words\", \"event_type\": \"last_words_spoken\", \"actor_id\": 6, \"target_id\": null, \"public_payload\": {\"day\": 1, \"player_id\": 6, \"speech\": \"P6（周棠·棠姨）: 这茶喝到最后一口了，我把话摊开说。别把人情当逻辑。我是好人，平民一个，按公开信息打。P5一开始就点我观察，但自己没给硬链条，P1跳查验后，他跟着大流投我，没追问查验真伪，也没转火查杀目标P3，这递台阶的味儿，你们自己品。票型集中，你们看清我身份了，明天再盘P1的查验，好人别被情绪绑架，关系网捋清楚再投。\", \"public_reason\": \"作为被投票出局的玩家，在遗言阶段根据公开信息澄清自己的好人身份，并提醒好人阵营关注P5的投票行为和P1查验的后续验证，避免好人被误导。\"}}, {\"id\": \"65559147-cfdc-414b-a6c9-5676a3ff1ec7\", \"day\": 1, \"phase\": \"exile_resolution\", \"event_type\": \"phase_changed\", \"actor_id\": null, \"target_id\": null, \"public_payload\": {\"phase\": \"exile_resolution\"}}, {\"id\": \"398876ea-3280-43c0-a23c-7fcbb9cef344\", \"day\": 1, \"phase\": \"win_check\", \"event_type\": \"phase_changed\", \"actor_id\": null, \"target_id\": null, \"public_payload\": {\"phase\": \"win_check\"}}, {\"id\": \"f9dcee4a-96a9-40c4-be0c-358903e71d25\", \"day\": 2, \"phase\": \"night_start\", \"event_type\": \"phase_changed\", \"actor_id\": null, \"target_id\": null, \"public_payload\": {\"phase\": \"night_start\"}}, {\"id\": \"b79d4e93-356f-4f4c-aef4-a84ec4c5fd9a\", \"day\": 2, \"phase\": \"werewolf_kill\", \"event_type\": \"phase_changed\", \"actor_id\": null, \"target_id\": null, \"public_payload\": {\"phase\": \"werewolf_kill\"}}, {\"id\": \"08785522-7795-445d-bfa9-2944fee623f1\", \"day\": 2, \"phase\": \"werewolf_kill\", \"event_type\": \"night_kill_selected\", \"actor_id\": null, \"target_id\": null, \"public_payload\": {\"night_action\": \"resolved_hidden\"}}, {\"id\": \"22430bca-777e-4247-98d9-987d809d99bd\", \"day\": 2, \"phase\": \"seer_check\", \"event_type\": \"phase_changed\", \"actor_id\": null, \"target_id\": null, \"public_payload\": {\"phase\": \"seer_check\"}}, {\"id\": \"5790fb16-32d1-400b-82dc-ef7336da42c4\", \"day\": 2, \"phase\": \"seer_check\", \"event_type\": \"seer_checked\", \"actor_id\": null, \"target_id\": null, \"public_payload\": {\"night_action\": \"seer_check_hidden\"}}, {\"id\": \"adc8f8da-dd39-45fb-822c-c395fb5ecf3d\", \"day\": 2, \"phase\": \"witch_action\", \"event_type\": \"phase_changed\", \"actor_id\": null, \"target_id\": null, \"public_payload\": {\"phase\": \"witch_action\"}}, {\"id\": \"94d4aa8f-8a28-4969-8ecd-cf4f368e28db\", \"day\": 2, \"phase\": \"witch_action\", \"event_type\": \"witch_used_medicine\", \"actor_id\": null, \"target_id\": null, \"public_payload\": {\"night_action\": \"witch_action_hidden\"}}, {\"id\": \"298ea930-9157-4052-bf79-b9f06e0beb27\", \"day\": 2, \"phase\": \"night_resolution\", \"event_type\": \"phase_changed\", \"actor_id\": null, \"target_id\": null, \"public_payload\": {\"phase\": \"night_resolution\"}}, {\"id\": \"d7691a65-dee5-4f5f-864c-b7425c97e051\", \"day\": 2, \"phase\": \"night_resolution\", \"event_type\": \"player_died\", \"actor_id\": null, \"target_id\": 2, \"public_payload\": {\"target_id\": 2, \"reason\": \"night_kill\"}}, {\"id\": \"c4e3e45f-c670-4060-9924-7950638e37b8\", \"day\": 2, \"phase\": \"night_resolution\", \"event_type\": \"player_died\", \"actor_id\": null, \"target_id\": 3, \"public_payload\": {\"target_id\": 3, \"reason\": \"poison\"}}, {\"id\": \"522efbaf-9daf-4a83-b9bd-35b3a164acc4\", \"day\": 2, \"phase\": \"win_check\", \"event_type\": \"phase_changed\", \"actor_id\": null, \"target_id\": null, \"public_payload\": {\"phase\": \"win_check\"}}, {\"id\": \"f51410d1-febc-4c44-a899-6758cfcc5c3a\", \"day\": 2, \"phase\": \"day_announcement\", \"event_type\": \"phase_changed\", \"actor_id\": null, \"target_id\": null, \"public_payload\": {\"phase\": \"day_announcement\"}}, {\"id\": \"01c03a1d-c904-4c3b-aec4-7369021ba7db\", \"day\": 2, \"phase\": \"day_announcement\", \"event_type\": \"day_announced\", \"actor_id\": null, \"target_id\": null, \"public_payload\": {\"announced_deaths\": [2, 3]}}, {\"id\": \"b187c6de-e54f-402c-94d9-ed4df2ec1f21\", \"day\": 2, \"phase\": \"last_words\", \"event_type\": \"phase_changed\", \"actor_id\": null, \"target_id\": null, \"public_payload\": {\"phase\": \"last_words\"}}, {\"id\": \"20b65554-0383-4861-a330-6296350f84b3\", \"day\": 2, \"phase\": \"last_words\", \"event_type\": \"last_words_spoken\", \"actor_id\": 2, \"target_id\": null, \"public_payload\": {\"day\": 2, \"player_id\": 2, \"speech\": \"P2（许明澜·夜班主持）: 把话说完整一点。我是平民，根据公开信息判断 P5 最可疑。请好人阵营继续推进。\", \"public_reason\": \"遗言\"}}, {\"id\": \"cb63251f-d782-49d5-8554-0ea45cde42f1\", \"day\": 2, \"phase\": \"day_announcement\", \"event_type\": \"phase_changed\", \"actor_id\": null, \"target_id\": null, \"public_payload\": {\"phase\": \"day_announcement\"}}, {\"id\": \"bad578b5-f135-4455-8d6b-3b3073b79a06\", \"day\": 2, \"phase\": \"last_words\", \"event_type\": \"phase_changed\", \"actor_id\": null, \"target_id\": null, \"public_payload\": {\"phase\": \"last_words\"}}, {\"id\": \"bc3e67bd-7842-454a-9885-247f449c2cd9\", \"day\": 2, \"phase\": \"last_words\", \"event_type\": \"last_words_spoken\", \"actor_id\": 3, \"target_id\": null, \"public_payload\": {\"day\": 2, \"player_id\": 3, \"speech\": \"P3（林昭白·手术灯）: 别把小伤当主因。我站好人视角，P5 的逻辑链有问题。希望好人能看清局势。\", \"public_reason\": \"遗言\"}}, {\"id\": \"7ec7d709-4050-46ed-8bc1-c1e234ac2795\", \"day\": 2, \"phase\": \"day_announcement\", \"event_type\": \"phase_changed\", \"actor_id\": null, \"target_id\": null, \"public_payload\": {\"phase\": \"day_announcement\"}}, {\"id\": \"5d20779c-d3c1-4b19-a110-ce16b3704c66\", \"day\": 2, \"phase\": \"speech\", \"event_type\": \"phase_changed\", \"actor_id\": null, \"target_id\": null, \"public_payload\": {\"phase\": \"speech\"}}], \"public_memory_view\": {\"speeches\": [], \"votes\": [], \"deaths\": [], \"public_events\": [], \"revealed_claims\": [], \"suspicion_notes\": [], \"day_discussion_history\": []}}, \"agent_input_contract\": {\"contract_version\": \"agent-io/v1\", \"envelope_id\": \"f4bf9856-0565-42b7-8f9a-719f9a39767f\", \"visibility\": \"public_expression\", \"game_id\": \"522a8447-c374-47f5-8a3f-5913fab3ed3a\", \"player_id\": 4, \"day\": 2, \"phase\": \"speech\", \"action_request\": {\"requested_action\": \"speech\", \"phase\": \"speech\", \"allowed_actions\": [\"speech\"], \"requires_public_expression\": true}, \"public_observation\": {\"game_id\": \"522a8447-c374-47f5-8a3f-5913fab3ed3a\", \"day\": 2, \"phase\": \"speech\", \"alive_players\": [{\"id\": 1, \"seat\": 1, \"name\": \"P1\", \"alive\": true, \"is_human\": false, \"claim\": null, \"vote_target\": 6}, {\"id\": 4, \"seat\": 4, \"name\": \"P4\", \"alive\": true, \"is_human\": false, \"claim\": null, \"vote_target\": 6}, {\"id\": 5, \"seat\": 5, \"name\": \"P5\", \"alive\": true, \"is_human\": false, \"claim\": null, \"vote_target\": 6}], \"dead_players_public\": [{\"id\": 2, \"seat\": 2, \"name\": \"P2\", \"alive\": false, \"is_human\": false, \"claim\": null, \"vote_target\": 6}, {\"id\": 3, \"seat\": 3, \"name\": \"P3\", \"alive\": false, \"is_human\": false, \"claim\": null, \"vote_target\": 6}, {\"id\": 6, \"seat\": 6, \"name\": \"P6\", \"alive\": false, \"is_human\": false, \"claim\": null, \"vote_target\": 5}], \"public_speeches\": [{\"day\": 1, \"player_id\": 5, \"speech\": \"P5（韩峥·拳馆老韩）: 别躲拳。我更关注场上的发言逻辑，P6 的位置需要重点观察。会保护自己认定的好人 别把推测说成确定信息。\", \"public_reason\": \"第一天平安夜，需要通过发言观察行为逻辑。P6 在后置位，可能掌握更多信息，需要重点观察其发言是否回避问题或强行站边。保护我认定的好人，但反对将推测说成确定信息。\"}, {\"day\": 1, \"player_id\": 6, \"speech\": \"P6（周棠·棠姨）: 这话我听着不踏实。我是按公开信息打，记谁给谁递过话。。目前 P5 的狼面最高，因为他的发言和投票没有形成稳定链条。\", \"public_reason\": \"第一天平安夜，场上信息不多。P5（韩峥）上一轮发言点我需要重点观察，但他的发言逻辑本身缺乏支撑，没有形成可以验证的链条。我作为后置位，需要回应这个指向并观察他的反应。目前公开信息里，P5是唯一发言且未形成稳定逻辑线的人，所以怀疑度最高。\"}, {\"day\": 1, \"player_id\": 1, \"speech\": \"P1（沈砚舟·冷茶）: 我先把账摊开。目前场上发言两位。P5（韩峥）：点P6位置要观察。P6（周棠）：反指P5狼面最高，理由是发言没形成链条。我作为前置位，先复述这个链条。我摊牌给硬信息，P3 是狼人。这不是直觉，是我的查验结果；接下来请围绕这个结果回看 P6 的站边。P6质疑P5，但没给新信息。P5点P6，逻辑单薄。别急着归票，先看链条。今天出P3。\", \"public_reason\": \"第一天平安夜，我作为前置位发言。复述P5和P6的发言焦点：P5点P6观察，P6反指P5。我作为查验者，给出硬信息P3是狼人。要求后续发言围绕这个查验结果，回看P5和P6的站边逻辑。\"}, {\"day\": 1, \"player_id\": 2, \"speech\": \"P2（许明澜·夜班主持）: 我听到一个停顿。我是按公开信息打，记住每个人被追问时的第一句话。。目前 P6 的狼面最高，因为他的发言和投票没有形成稳定链条。\", \"public_reason\": \"第一天平安夜，场上信息不多。P1（沈砚舟）给出了查验P3是狼人的硬信息，并要求后续发言围绕这个结果回看P5和P6的站边。P5（韩峥）前置位点P6观察，但逻辑单薄。P6（周棠）反指P5狼面最高，理由是发言没形成链条。我作为后置位，需要回应P1的查验，并观察P6对P1硬信息的反应。P6的发言聚焦于P5，但回避了P1查验结果带来的信息压力，其站边和逻辑链条存在断裂，所以目前怀疑度最高。\"}, {\"day\": 1, \"player_id\": 3, \"speech\": \"P3（林昭白·手术灯）: 先处理高危点。我先按风险分诊式推理拆一下，P6 的票型和发言节奏不在一条线上。会主动给出优先级 这一轮我不会把话说满，但会先把 P6 放进第一狼坑。 如果有人跳信息位，我会看他的验人链和投票链能不能互相咬合，不吃单边归票。\", \"public_reason\": \"公开发言给出票型和怀疑对象\"}, {\"day\": 1, \"player_id\": 4, \"speech\": \"P4（唐栀雨·旧书签）: 我翻了翻前面的发言记录，有个细节有点硌手。P5（韩峥）最初点P6观察，P6（周棠）立刻反指P5狼面最高，理由是发言没形成链条。我记得P6原话是‘按公开信息打，记谁给谁递过话’，但接下来的指认其实没引用任何具体递话细节，这个逻辑断点让我停了一下。P1（沈砚舟）跳查验给P3，要求大家回看P5和P6的站边，P2（许明澜）也点P6狼面最高。P3（林昭白）作为被查杀的焦点，发言重点放在P6身上，说‘票型和发言节奏不在一条线上’。\", \"public_reason\": \"第一天平安夜，场上出现P1的查验指认P3为狼。我需要对照每位玩家的发言原话和逻辑链条。P6在P5点其观察后立刻反指，但理由笼统；P1给硬信息后，P6继续回避对查验的回应；P3作为被查杀者，不自证而是转移焦点到P6。这些细节构成我当前怀疑的基础：P3第一狼坑，P6备选。\"}], \"public_votes\": [{\"day\": 1, \"voter_id\": 1, \"target_id\": 6, \"public_reason\": \"我先把账摊开。我跳了预言家，给P3发查杀。发言圈一圈下来，P3作为焦点，不自证，转火P6。P2、P4也点P6。P6的发言有断链：他说‘记谁给谁递过话’，但没举出任何具体细节。P1（我）给硬信息后，P6没回应查验压力，继续打P5。这个逻辑链条对不上。今天出P6，看清他的身份。\"}, {\"day\": 1, \"voter_id\": 2, \"target_id\": 6, \"public_reason\": \"P1给了查验P3的硬信息，但P3作为焦点，没有自证，反而转火P6，这不符合好人的行为逻辑。P6在发言中声称‘按公开信息打，记谁给谁递过话’，但随后对P5的指认没有引用任何具体细节，这个逻辑断点让他的发言链条显得不完整。P1查验后，P6继续回避对查验的回应，坚持打P5，这种回避查验压力的行为加深了我的怀疑。今天出P6，可以看清他的身份，并帮助验证P1查验的真伪。\"}, {\"day\": 1, \"voter_id\": 3, \"target_id\": 6, \"public_reason\": \"这个症状不对，我投给 P6：按风险分诊式推理看，他的公开行为最可疑。P6在发言中声称‘按公开信息打，记谁给谁递过话’，但随后的指认并没有引用任何具体细节，这是明显的逻辑断链。P1给出查验硬信息后，P6没有回应查验压力，继续打P5，这种回避行为在风险评估里属于高危信号。P2和P1的投票也指向P6，票型集中。今天出P6，能看清他的身份，也能验证P1查验的真伪。\"}, {\"day\": 1, \"voter_id\": 4, \"target_id\": 6, \"public_reason\": \"我翻了翻发言记录，这个细节有点硌手。P6（周棠）原话是‘按公开信息打，记谁给谁递过话’，但接下来指认P5时，没有引用任何具体的递话细节，这个逻辑断点让我停了一下。P1跳查验给P3后，P6的发言继续聚焦P5，没有回应查验带来的信息压力。P3作为被查杀焦点，发言也是转火P6，而不是自证。对照票型，P1、P2、P3都投了P6，票型集中。今天出P6，可以看清他的身份，也方便明天盘P1查验的真伪。我先不把话说死，但这个链条需要今天拆一拆。\"}, {\"day\": 1, \"voter_id\": 5, \"target_id\": 6, \"public_reason\": \"正面给答案，我投给 P6：按对抗压力测试看，他的公开行为最可疑。P6说‘记谁给谁递过话’，但指认我时没举出任何具体细节，这是虚招。P1跳查验给P3后，P6不回应查验压力，继续打我，这躲拳躲得太明显。票型已经集中，今天必须看清他的身份。\"}, {\"day\": 1, \"voter_id\": 6, \"target_id\": 5, \"public_reason\": \"谁给谁递了台阶，我投给 P5：按关系网推理看，他的公开行为最可疑。P5一开始就点我需要重点观察，但他自己说‘别把推测说成确定信息’，可他自己对我的指认就是推测，没给具体链条。P1跳查验给P3后，P5跟着大家投我，没提查验的真伪，也没追问P3，这递台阶的味儿太明显了。票型已经集中，今天看清他的身份，明天再盘P1的查验。\"}], \"public_claims\": [], \"announced_deaths\": [2, 3], \"current_speaker\": 4, \"available_public_actions\": [\"speech\", \"vote\"], \"public_timeline\": [{\"id\": \"0ff6dd99-059c-4d28-9e38-bfef89e868e8\", \"day\": 0, \"phase\": \"setup\", \"event_type\": \"game_created\", \"actor_id\": null, \"target_id\": null, \"public_payload\": {\"num_players\": 6}}, {\"id\": \"c1c1f700-0105-4643-8879-5a8c02a6810a\", \"day\": 1, \"phase\": \"night_start\", \"event_type\": \"phase_changed\", \"actor_id\": null, \"target_id\": null, \"public_payload\": {\"phase\": \"night_start\"}}, {\"id\": \"f7cfdc41-6e59-4325-b236-fa1dc603a789\", \"day\": 1, \"phase\": \"werewolf_kill\", \"event_type\": \"phase_changed\", \"actor_id\": null, \"target_id\": null, \"public_payload\": {\"phase\": \"werewolf_kill\"}}, {\"id\": \"980ae681-45ed-4e42-93f9-0b7e9b6344ed\", \"day\": 1, \"phase\": \"werewolf_kill\", \"event_type\": \"night_kill_selected\", \"actor_id\": null, \"target_id\": null, \"public_payload\": {\"night_action\": \"resolved_hidden\"}}, {\"id\": \"86f2c192-1114-4ad2-8e64-bfe0801721b5\", \"day\": 1, \"phase\": \"seer_check\", \"event_type\": \"phase_changed\", \"actor_id\": null, \"target_id\": null, \"public_payload\": {\"phase\": \"seer_check\"}}, {\"id\": \"4a1949f3-d698-4fa1-8b77-3714b193cf32\", \"day\": 1, \"phase\": \"seer_check\", \"event_type\": \"seer_checked\", \"actor_id\": null, \"target_id\": null, \"public_payload\": {\"night_action\": \"seer_check_hidden\"}}, {\"id\": \"31f1cf3e-3ca4-4745-9e72-321093117ec4\", \"day\": 1, \"phase\": \"witch_action\", \"event_type\": \"phase_changed\", \"actor_id\": null, \"target_id\": null, \"public_payload\": {\"phase\": \"witch_action\"}}, {\"id\": \"24686dde-d7c7-4214-bb4e-5dbcf00de18b\", \"day\": 1, \"phase\": \"witch_action\", \"event_type\": \"witch_used_medicine\", \"actor_id\": null, \"target_id\": null, \"public_payload\": {\"night_action\": \"witch_action_hidden\"}}, {\"id\": \"ceaefd3c-b175-45e4-b12c-4255cd2679d6\", \"day\": 1, \"phase\": \"night_resolution\", \"event_type\": \"phase_changed\", \"actor_id\": null, \"target_id\": null, \"public_payload\": {\"phase\": \"night_resolution\"}}, {\"id\": \"fe1de35b-f0bc-4dd3-929b-0c1f59e35bfe\", \"day\": 1, \"phase\": \"win_check\", \"event_type\": \"phase_changed\", \"actor_id\": null, \"target_id\": null, \"public_payload\": {\"phase\": \"win_check\"}}, {\"id\": \"57f3bb0c-af13-4e24-8344-be47be274f25\", \"day\": 1, \"phase\": \"day_announcement\", \"event_type\": \"phase_changed\", \"actor_id\": null, \"target_id\": null, \"public_payload\": {\"phase\": \"day_announcement\"}}, {\"id\": \"1df88104-55e4-4844-a360-288e810579ca\", \"day\": 1, \"phase\": \"day_announcement\", \"event_type\": \"day_announced\", \"actor_id\": null, \"target_id\": null, \"public_payload\": {\"announced_deaths\": []}}, {\"id\": \"30b55798-d68f-4267-994d-099097e04d11\", \"day\": 1, \"phase\": \"speech\", \"event_type\": \"phase_changed\", \"actor_id\": null, \"target_id\": null, \"public_payload\": {\"phase\": \"speech\"}}, {\"id\": \"5f4c1ea7-e4e8-4a0c-b912-1399e943da23\", \"day\": 1, \"phase\": \"speech\", \"event_type\": \"speech_added\", \"actor_id\": 5, \"target_id\": null, \"public_payload\": {\"day\": 1, \"player_id\": 5, \"speech\": \"P5（韩峥·拳馆老韩）: 别躲拳。我更关注场上的发言逻辑，P6 的位置需要重点观察。会保护自己认定的好人 别把推测说成确定信息。\", \"public_reason\": \"第一天平安夜，需要通过发言观察行为逻辑。P6 在后置位，可能掌握更多信息，需要重点观察其发言是否回避问题或强行站边。保护我认定的好人，但反对将推测说成确定信息。\"}}, {\"id\": \"97260a9b-f8d2-480b-a375-827143546ad0\", \"day\": 1, \"phase\": \"speech\", \"event_type\": \"speech_added\", \"actor_id\": 6, \"target_id\": null, \"public_payload\": {\"day\": 1, \"player_id\": 6, \"speech\": \"P6（周棠·棠姨）: 这话我听着不踏实。我是按公开信息打，记谁给谁递过话。。目前 P5 的狼面最高，因为他的发言和投票没有形成稳定链条。\", \"public_reason\": \"第一天平安夜，场上信息不多。P5（韩峥）上一轮发言点我需要重点观察，但他的发言逻辑本身缺乏支撑，没有形成可以验证的链条。我作为后置位，需要回应这个指向并观察他的反应。目前公开信息里，P5是唯一发言且未形成稳定逻辑线的人，所以怀疑度最高。\"}}, {\"id\": \"6d2af660-e045-41d8-826b-88acf4a373c6\", \"day\": 1, \"phase\": \"speech\", \"event_type\": \"speech_added\", \"actor_id\": 1, \"target_id\": null, \"public_payload\": {\"day\": 1, \"player_id\": 1, \"speech\": \"P1（沈砚舟·冷茶）: 我先把账摊开。目前场上发言两位。P5（韩峥）：点P6位置要观察。P6（周棠）：反指P5狼面最高，理由是发言没形成链条。我作为前置位，先复述这个链条。我摊牌给硬信息，P3 是狼人。这不是直觉，是我的查验结果；接下来请围绕这个结果回看 P6 的站边。P6质疑P5，但没给新信息。P5点P6，逻辑单薄。别急着归票，先看链条。今天出P3。\", \"public_reason\": \"第一天平安夜，我作为前置位发言。复述P5和P6的发言焦点：P5点P6观察，P6反指P5。我作为查验者，给出硬信息P3是狼人。要求后续发言围绕这个查验结果，回看P5和P6的站边逻辑。\"}}, {\"id\": \"17486ab3-95ba-43ea-bf3c-41776202f068\", \"day\": 1, \"phase\": \"speech\", \"event_type\": \"speech_added\", \"actor_id\": 2, \"target_id\": null, \"public_payload\": {\"day\": 1, \"player_id\": 2, \"speech\": \"P2（许明澜·夜班主持）: 我听到一个停顿。我是按公开信息打，记住每个人被追问时的第一句话。。目前 P6 的狼面最高，因为他的发言和投票没有形成稳定链条。\", \"public_reason\": \"第一天平安夜，场上信息不多。P1（沈砚舟）给出了查验P3是狼人的硬信息，并要求后续发言围绕这个结果回看P5和P6的站边。P5（韩峥）前置位点P6观察，但逻辑单薄。P6（周棠）反指P5狼面最高，理由是发言没形成链条。我作为后置位，需要回应P1的查验，并观察P6对P1硬信息的反应。P6的发言聚焦于P5，但回避了P1查验结果带来的信息压力，其站边和逻辑链条存在断裂，所以目前怀疑度最高。\"}}, {\"id\": \"7c0740fb-1fcd-455d-adb3-d44e53d9e6fa\", \"day\": 1, \"phase\": \"speech\", \"event_type\": \"speech_added\", \"actor_id\": 3, \"target_id\": null, \"public_payload\": {\"day\": 1, \"player_id\": 3, \"speech\": \"P3（林昭白·手术灯）: 先处理高危点。我先按风险分诊式推理拆一下，P6 的票型和发言节奏不在一条线上。会主动给出优先级 这一轮我不会把话说满，但会先把 P6 放进第一狼坑。 如果有人跳信息位，我会看他的验人链和投票链能不能互相咬合，不吃单边归票。\", \"public_reason\": \"公开发言给出票型和怀疑对象\"}}, {\"id\": \"740ee3d4-4b4d-4162-af4d-e84df7cbb2f7\", \"day\": 1, \"phase\": \"speech\", \"event_type\": \"speech_added\", \"actor_id\": 4, \"target_id\": null, \"public_payload\": {\"day\": 1, \"player_id\": 4, \"speech\": \"P4（唐栀雨·旧书签）: 我翻了翻前面的发言记录，有个细节有点硌手。P5（韩峥）最初点P6观察，P6（周棠）立刻反指P5狼面最高，理由是发言没形成链条。我记得P6原话是‘按公开信息打，记谁给谁递过话’，但接下来的指认其实没引用任何具体递话细节，这个逻辑断点让我停了一下。P1（沈砚舟）跳查验给P3，要求大家回看P5和P6的站边，P2（许明澜）也点P6狼面最高。P3（林昭白）作为被查杀的焦点，发言重点放在P6身上，说‘票型和发言节奏不在一条线上’。\", \"public_reason\": \"第一天平安夜，场上出现P1的查验指认P3为狼。我需要对照每位玩家的发言原话和逻辑链条。P6在P5点其观察后立刻反指，但理由笼统；P1给硬信息后，P6继续回避对查验的回应；P3作为被查杀者，不自证而是转移焦点到P6。这些细节构成我当前怀疑的基础：P3第一狼坑，P6备选。\"}}, {\"id\": \"43ed7190-462a-4873-94d2-feb7c809c8b7\", \"day\": 1, \"phase\": \"vote\", \"event_type\": \"phase_changed\", \"actor_id\": null, \"target_id\": null, \"public_payload\": {\"phase\": \"vote\"}}, {\"id\": \"cb4f87c8-2b85-4cf7-988f-ae9c97cd38f3\", \"day\": 1, \"phase\": \"vote\", \"event_type\": \"vote_cast\", \"actor_id\": 1, \"target_id\": 6, \"public_payload\": {\"day\": 1, \"voter_id\": 1, \"target_id\": 6, \"public_reason\": \"我先把账摊开。我跳了预言家，给P3发查杀。发言圈一圈下来，P3作为焦点，不自证，转火P6。P2、P4也点P6。P6的发言有断链：他说‘记谁给谁递过话’，但没举出任何具体细节。P1（我）给硬信息后，P6没回应查验压力，继续打P5。这个逻辑链条对不上。今天出P6，看清他的身份。\"}}, {\"id\": \"fb57983d-ae0b-4694-89e1-b35937713a3d\", \"day\": 1, \"phase\": \"vote\", \"event_type\": \"vote_cast\", \"actor_id\": 2, \"target_id\": 6, \"public_payload\": {\"day\": 1, \"voter_id\": 2, \"target_id\": 6, \"public_reason\": \"P1给了查验P3的硬信息，但P3作为焦点，没有自证，反而转火P6，这不符合好人的行为逻辑。P6在发言中声称‘按公开信息打，记谁给谁递过话’，但随后对P5的指认没有引用任何具体细节，这个逻辑断点让他的发言链条显得不完整。P1查验后，P6继续回避对查验的回应，坚持打P5，这种回避查验压力的行为加深了我的怀疑。今天出P6，可以看清他的身份，并帮助验证P1查验的真伪。\"}}, {\"id\": \"24c852a2-15f5-4111-b9a0-ada3aeac17d0\", \"day\": 1, \"phase\": \"vote\", \"event_type\": \"vote_cast\", \"actor_id\": 3, \"target_id\": 6, \"public_payload\": {\"day\": 1, \"voter_id\": 3, \"target_id\": 6, \"public_reason\": \"这个症状不对，我投给 P6：按风险分诊式推理看，他的公开行为最可疑。P6在发言中声称‘按公开信息打，记谁给谁递过话’，但随后的指认并没有引用任何具体细节，这是明显的逻辑断链。P1给出查验硬信息后，P6没有回应查验压力，继续打P5，这种回避行为在风险评估里属于高危信号。P2和P1的投票也指向P6，票型集中。今天出P6，能看清他的身份，也能验证P1查验的真伪。\"}}, {\"id\": \"06163e6c-8a13-4e5c-8a71-f9ec9fbfa109\", \"day\": 1, \"phase\": \"vote\", \"event_type\": \"vote_cast\", \"actor_id\": 4, \"target_id\": 6, \"public_payload\": {\"day\": 1, \"voter_id\": 4, \"target_id\": 6, \"public_reason\": \"我翻了翻发言记录，这个细节有点硌手。P6（周棠）原话是‘按公开信息打，记谁给谁递过话’，但接下来指认P5时，没有引用任何具体的递话细节，这个逻辑断点让我停了一下。P1跳查验给P3后，P6的发言继续聚焦P5，没有回应查验带来的信息压力。P3作为被查杀焦点，发言也是转火P6，而不是自证。对照票型，P1、P2、P3都投了P6，票型集中。今天出P6，可以看清他的身份，也方便明天盘P1查验的真伪。我先不把话说死，但这个链条需要今天拆一拆。\"}}, {\"id\": \"f8630d65-3b48-42d8-9a1b-16728db19818\", \"day\": 1, \"phase\": \"vote\", \"event_type\": \"vote_cast\", \"actor_id\": 5, \"target_id\": 6, \"public_payload\": {\"day\": 1, \"voter_id\": 5, \"target_id\": 6, \"public_reason\": \"正面给答案，我投给 P6：按对抗压力测试看，他的公开行为最可疑。P6说‘记谁给谁递过话’，但指认我时没举出任何具体细节，这是虚招。P1跳查验给P3后，P6不回应查验压力，继续打我，这躲拳躲得太明显。票型已经集中，今天必须看清他的身份。\"}}, {\"id\": \"f815aba9-305c-4582-bd23-1d3d54184fc6\", \"day\": 1, \"phase\": \"vote\", \"event_type\": \"vote_cast\", \"actor_id\": 6, \"target_id\": 5, \"public_payload\": {\"day\": 1, \"voter_id\": 6, \"target_id\": 5, \"public_reason\": \"谁给谁递了台阶，我投给 P5：按关系网推理看，他的公开行为最可疑。P5一开始就点我需要重点观察，但他自己说‘别把推测说成确定信息’，可他自己对我的指认就是推测，没给具体链条。P1跳查验给P3后，P5跟着大家投我，没提查验的真伪，也没追问P3，这递台阶的味儿太明显了。票型已经集中，今天看清他的身份，明天再盘P1的查验。\"}}, {\"id\": \"a18c970b-3d34-4616-9254-1d70215502ba\", \"day\": 1, \"phase\": \"exile_resolution\", \"event_type\": \"phase_changed\", \"actor_id\": null, \"target_id\": null, \"public_payload\": {\"phase\": \"exile_resolution\"}}, {\"id\": \"c8989e6f-b1ee-4155-a946-1c8b5ad7b0e0\", \"day\": 1, \"phase\": \"exile_resolution\", \"event_type\": \"player_died\", \"actor_id\": null, \"target_id\": 6, \"public_payload\": {\"target_id\": 6, \"reason\": \"exile\"}}, {\"id\": \"880edcb8-5aeb-46c5-8ff5-52df7a647c4b\", \"day\": 1, \"phase\": \"exile_resolution\", \"event_type\": \"player_exiled\", \"actor_id\": null, \"target_id\": 6, \"public_payload\": {\"target_id\": 6}}, {\"id\": \"c0bba6ed-29f6-4bc7-9dc2-9d3cc6064b91\", \"day\": 1, \"phase\": \"last_words\", \"event_type\": \"phase_changed\", \"actor_id\": null, \"target_id\": null, \"public_payload\": {\"phase\": \"last_words\"}}, {\"id\": \"1c833c5f-6946-4a07-b3ca-f12683e8e749\", \"day\": 1, \"phase\": \"last_words\", \"event_type\": \"last_words_spoken\", \"actor_id\": 6, \"target_id\": null, \"public_payload\": {\"day\": 1, \"player_id\": 6, \"speech\": \"P6（周棠·棠姨）: 这茶喝到最后一口了，我把话摊开说。别把人情当逻辑。我是好人，平民一个，按公开信息打。P5一开始就点我观察，但自己没给硬链条，P1跳查验后，他跟着大流投我，没追问查验真伪，也没转火查杀目标P3，这递台阶的味儿，你们自己品。票型集中，你们看清我身份了，明天再盘P1的查验，好人别被情绪绑架，关系网捋清楚再投。\", \"public_reason\": \"作为被投票出局的玩家，在遗言阶段根据公开信息澄清自己的好人身份，并提醒好人阵营关注P5的投票行为和P1查验的后续验证，避免好人被误导。\"}}, {\"id\": \"65559147-cfdc-414b-a6c9-5676a3ff1ec7\", \"day\": 1, \"phase\": \"exile_resolution\", \"event_type\": \"phase_changed\", \"actor_id\": null, \"target_id\": null, \"public_payload\": {\"phase\": \"exile_resolution\"}}, {\"id\": \"398876ea-3280-43c0-a23c-7fcbb9cef344\", \"day\": 1, \"phase\": \"win_check\", \"event_type\": \"phase_changed\", \"actor_id\": null, \"target_id\": null, \"public_payload\": {\"phase\": \"win_check\"}}, {\"id\": \"f9dcee4a-96a9-40c4-be0c-358903e71d25\", \"day\": 2, \"phase\": \"night_start\", \"event_type\": \"phase_changed\", \"actor_id\": null, \"target_id\": null, \"public_payload\": {\"phase\": \"night_start\"}}, {\"id\": \"b79d4e93-356f-4f4c-aef4-a84ec4c5fd9a\", \"day\": 2, \"phase\": \"werewolf_kill\", \"event_type\": \"phase_changed\", \"actor_id\": null, \"target_id\": null, \"public_payload\": {\"phase\": \"werewolf_kill\"}}, {\"id\": \"08785522-7795-445d-bfa9-2944fee623f1\", \"day\": 2, \"phase\": \"werewolf_kill\", \"event_type\": \"night_kill_selected\", \"actor_id\": null, \"target_id\": null, \"public_payload\": {\"night_action\": \"resolved_hidden\"}}, {\"id\": \"22430bca-777e-4247-98d9-987d809d99bd\", \"day\": 2, \"phase\": \"seer_check\", \"event_type\": \"phase_changed\", \"actor_id\": null, \"target_id\": null, \"public_payload\": {\"phase\": \"seer_check\"}}, {\"id\": \"5790fb16-32d1-400b-82dc-ef7336da42c4\", \"day\": 2, \"phase\": \"seer_check\", \"event_type\": \"seer_checked\", \"actor_id\": null, \"target_id\": null, \"public_payload\": {\"night_action\": \"seer_check_hidden\"}}, {\"id\": \"adc8f8da-dd39-45fb-822c-c395fb5ecf3d\", \"day\": 2, \"phase\": \"witch_action\", \"event_type\": \"phase_changed\", \"actor_id\": null, \"target_id\": null, \"public_payload\": {\"phase\": \"witch_action\"}}, {\"id\": \"94d4aa8f-8a28-4969-8ecd-cf4f368e28db\", \"day\": 2, \"phase\": \"witch_action\", \"event_type\": \"witch_used_medicine\", \"actor_id\": null, \"target_id\": null, \"public_payload\": {\"night_action\": \"witch_action_hidden\"}}, {\"id\": \"298ea930-9157-4052-bf79-b9f06e0beb27\", \"day\": 2, \"phase\": \"night_resolution\", \"event_type\": \"phase_changed\", \"actor_id\": null, \"target_id\": null, \"public_payload\": {\"phase\": \"night_resolution\"}}, {\"id\": \"d7691a65-dee5-4f5f-864c-b7425c97e051\", \"day\": 2, \"phase\": \"night_resolution\", \"event_type\": \"player_died\", \"actor_id\": null, \"target_id\": 2, \"public_payload\": {\"target_id\": 2, \"reason\": \"night_kill\"}}, {\"id\": \"c4e3e45f-c670-4060-9924-7950638e37b8\", \"day\": 2, \"phase\": \"night_resolution\", \"event_type\": \"player_died\", \"actor_id\": null, \"target_id\": 3, \"public_payload\": {\"target_id\": 3, \"reason\": \"poison\"}}, {\"id\": \"522efbaf-9daf-4a83-b9bd-35b3a164acc4\", \"day\": 2, \"phase\": \"win_check\", \"event_type\": \"phase_changed\", \"actor_id\": null, \"target_id\": null, \"public_payload\": {\"phase\": \"win_check\"}}, {\"id\": \"f51410d1-febc-4c44-a899-6758cfcc5c3a\", \"day\": 2, \"phase\": \"day_announcement\", \"event_type\": \"phase_changed\", \"actor_id\": null, \"target_id\": null, \"public_payload\": {\"phase\": \"day_announcement\"}}, {\"id\": \"01c03a1d-c904-4c3b-aec4-7369021ba7db\", \"day\": 2, \"phase\": \"day_announcement\", \"event_type\": \"day_announced\", \"actor_id\": null, \"target_id\": null, \"public_payload\": {\"announced_deaths\": [2, 3]}}, {\"id\": \"b187c6de-e54f-402c-94d9-ed4df2ec1f21\", \"day\": 2, \"phase\": \"last_words\", \"event_type\": \"phase_changed\", \"actor_id\": null, \"target_id\": null, \"public_payload\": {\"phase\": \"last_words\"}}, {\"id\": \"20b65554-0383-4861-a330-6296350f84b3\", \"day\": 2, \"phase\": \"last_words\", \"event_type\": \"last_words_spoken\", \"actor_id\": 2, \"target_id\": null, \"public_payload\": {\"day\": 2, \"player_id\": 2, \"speech\": \"P2（许明澜·夜班主持）: 把话说完整一点。我是平民，根据公开信息判断 P5 最可疑。请好人阵营继续推进。\", \"public_reason\": \"遗言\"}}, {\"id\": \"cb63251f-d782-49d5-8554-0ea45cde42f1\", \"day\": 2, \"phase\": \"day_announcement\", \"event_type\": \"phase_changed\", \"actor_id\": null, \"target_id\": null, \"public_payload\": {\"phase\": \"day_announcement\"}}, {\"id\": \"bad578b5-f135-4455-8d6b-3b3073b79a06\", \"day\": 2, \"phase\": \"last_words\", \"event_type\": \"phase_changed\", \"actor_id\": null, \"target_id\": null, \"public_payload\": {\"phase\": \"last_words\"}}, {\"id\": \"bc3e67bd-7842-454a-9885-247f449c2cd9\", \"day\": 2, \"phase\": \"last_words\", \"event_type\": \"last_words_spoken\", \"actor_id\": 3, \"target_id\": null, \"public_payload\": {\"day\": 2, \"player_id\": 3, \"speech\": \"P3（林昭白·手术灯）: 别把小伤当主因。我站好人视角，P5 的逻辑链有问题。希望好人能看清局势。\", \"public_reason\": \"遗言\"}}, {\"id\": \"7ec7d709-4050-46ed-8bc1-c1e234ac2795\", \"day\": 2, \"phase\": \"day_announcement\", \"event_type\": \"phase_changed\", \"actor_id\": null, \"target_id\": null, \"public_payload\": {\"phase\": \"day_announcement\"}}, {\"id\": \"5d20779c-d3c1-4b19-a110-ce16b3704c66\", \"day\": 2, \"phase\": \"speech\", \"event_type\": \"phase_changed\", \"actor_id\": null, \"target_id\": null, \"public_payload\": {\"phase\": \"speech\"}}], \"public_memory_view\": {\"speeches\": [], \"votes\": [], \"deaths\": [], \"public_events\": [], \"revealed_claims\": [], \"suspicion_notes\": [], \"day_discussion_history\": []}}, \"private_observation\": {}, \"role_extras\": {}, \"formatted_discussion_input\": {}, \"strategy_context\": {\"speech\": {\"persona_name\": \"唐栀雨\", \"persona_nickname\": \"旧书签\", \"speaking_style\": [\"细节丰富\", \"语气柔软\", \"结论不急但很准\"], \"signature_phrases\": [\"我记得你刚才不是这么说的\", \"这个细节有点硌手\", \"我先不把话说死\"], \"table_habits\": [\"喜欢对照原话\", \"会保留一两个备选狼坑\", \"不轻易被情绪带跑\"], \"public_image\": \"温柔、慢热，发言会引用别人原话，擅长从细节里找不自然。\"}, \"roleplay\": {\"mode\": \"public_expression_only\", \"virtual_player\": {\"name\": \"唐栀雨\", \"nickname\": \"旧书签\", \"age\": 29, \"occupation\": \"独立书店店主\", \"public_image\": \"温柔、慢热，发言会引用别人原话，擅长从细节里找不自然。\", \"speaking_style\": [\"细节丰富\", \"语气柔软\", \"结论不急但很准\"], \"signature_phrases\": [\"我记得你刚才不是这么说的\", \"这个细节有点硌手\", \"我先不把话说死\"], \"table_habits\": [\"喜欢对照原话\", \"会保留一两个备选狼坑\", \"不轻易被情绪带跑\"], \"avatar_hint\": \"米白围巾、旧书、雨伞\"}}, \"declassified_facts\": {\"self_player_id\": 4, \"own_claimable_role\": null}}, \"policy_context\": {\"approved_action\": {\"action_type\": \"speech\", \"target_player_id\": null, \"speech\": \"P4（唐栀雨·旧书签）: 我记得你刚才不是这么说的。我先按文本细读式推理拆一下，P5 的票型和发言节奏不在一条线上。喜欢对照原话 这一轮我不会把话说满，但会先把 P5 放进第一狼坑。 如果有人跳信息位，我会看他的验人链和投票链能不能互相咬合，不吃单边归票。\", \"vote_target\": null, \"skill_action\": null, \"confidence\": 0.69425, \"public_reason\": \"公开发言给出票型和怀疑对象\", \"private_decision_summary\": \"werewolf speech by 唐栀雨 using 文本细读式推理; target P5\", \"evidence_refs\": [\"public_speeches\", \"public_votes\"], \"risk_assessment\": \"moderate\", \"expected_team_benefit\": \"improves vote coordination\"}, \"declassified_facts\": {\"self_player_id\": 4, \"own_claimable_role\": null}, \"isolation\": \"private_state_removed\"}}, \"approved_public_action\": {\"action_type\": \"speech\", \"target_player_id\": null, \"vote_target\": null, \"confidence\": 0.69425}, \"language\": \"zh-CN\", \"output_contract\": {\"action_type\": \"speech\", \"target_player_id\": \"must equal approved_public_action.target_player_id\", \"speech\": \"中文公开发言，或 null\", \"vote_target\": \"must equal approved_public_action.vote_target\", \"confidence\": \"0..1\", \"public_reason\": \"中文公开理由，只能引用 public_observation\", \"private_decision_summary\": \"写成空字符串；公开通道没有私有推理\", \"risk_assessment\": \"中文公开风险概括\", \"expected_team_benefit\": \"中文公开收益概括\"}, \"hard_requirements\": [\"你是公开表达通道，只能读取 public_observation、public_strategy 和 approved_public_action。\", \"不得使用或猜测隐藏身份、队友、狼队计划、夜间行动、私有记忆、私有策略。\", \"不得改变 approved_public_action 中已经批准的目标。\", \"如果公开信息不足，就用票型、发言前后矛盾、站边、是否回避问题来解释。\", \"只输出一个 JSON object，不要 Markdown。\"]}"
+    }
+  ],
+  "observation": {
+    "public": {
+      "game_id": "522a8447-c374-47f5-8a3f-5913fab3ed3a",
+      "day": 2,
+      "phase": "speech",
+      "alive_players": [
+        {
+          "id": 1,
+          "seat": 1,
+          "name": "P1",
+          "alive": true,
+          "is_human": false,
+          "claim": null,
+          "vote_target": 6
+        },
+        {
+          "id": 4,
+          "seat": 4,
+          "name": "P4",
+          "alive": true,
+          "is_human": false,
+          "claim": null,
+          "vote_target": 6
+        },
+        {
+          "id": 5,
+          "seat": 5,
+          "name": "P5",
+          "alive": true,
+          "is_human": false,
+          "claim": null,
+          "vote_target": 6
+        }
+      ],
+      "dead_players_public": [
+        {
+          "id": 2,
+          "seat": 2,
+          "name": "P2",
+          "alive": false,
+          "is_human": false,
+          "claim": null,
+          "vote_target": 6
+        },
+        {
+          "id": 3,
+          "seat": 3,
+          "name": "P3",
+          "alive": false,
+          "is_human": false,
+          "claim": null,
+          "vote_target": 6
+        },
+        {
+          "id": 6,
+          "seat": 6,
+          "name": "P6",
+          "alive": false,
+          "is_human": false,
+          "claim": null,
+          "vote_target": 5
+        }
+      ],
+      "public_speeches": [
+        {
+          "day": 1,
+          "player_id": 5,
+          "speech": "P5（韩峥·拳馆老韩）: 别躲拳。我更关注场上的发言逻辑，P6 的位置需要重点观察。会保护自己认定的好人 别把推测说成确定信息。",
+          "public_reason": "第一天平安夜，需要通过发言观察行为逻辑。P6 在后置位，可能掌握更多信息，需要重点观察其发言是否回避问题或强行站边。保护我认定的好人，但反对将推测说成确定信息。"
+        },
+        {
+          "day": 1,
+          "player_id": 6,
+          "speech": "P6（周棠·棠姨）: 这话我听着不踏实。我是按公开信息打，记谁给谁递过话。。目前 P5 的狼面最高，因为他的发言和投票没有形成稳定链条。",
+          "public_reason": "第一天平安夜，场上信息不多。P5（韩峥）上一轮发言点我需要重点观察，但他的发言逻辑本身缺乏支撑，没有形成可以验证的链条。我作为后置位，需要回应这个指向并观察他的反应。目前公开信息里，P5是唯一发言且未形成稳定逻辑线的人，所以怀疑度最高。"
+        },
+        {
+          "day": 1,
+          "player_id": 1,
+          "speech": "P1（沈砚舟·冷茶）: 我先把账摊开。目前场上发言两位。P5（韩峥）：点P6位置要观察。P6（周棠）：反指P5狼面最高，理由是发言没形成链条。我作为前置位，先复述这个链条。我摊牌给硬信息，P3 是狼人。这不是直觉，是我的查验结果；接下来请围绕这个结果回看 P6 的站边。P6质疑P5，但没给新信息。P5点P6，逻辑单薄。别急着归票，先看链条。今天出P3。",
+          "public_reason": "第一天平安夜，我作为前置位发言。复述P5和P6的发言焦点：P5点P6观察，P6反指P5。我作为查验者，给出硬信息P3是狼人。要求后续发言围绕这个查验结果，回看P5和P6的站边逻辑。"
+        },
+        {
+          "day": 1,
+          "player_id": 2,
+          "speech": "P2（许明澜·夜班主持）: 我听到一个停顿。我是按公开信息打，记住每个人被追问时的第一句话。。目前 P6 的狼面最高，因为他的发言和投票没有形成稳定链条。",
+          "public_reason": "第一天平安夜，场上信息不多。P1（沈砚舟）给出了查验P3是狼人的硬信息，并要求后续发言围绕这个结果回看P5和P6的站边。P5（韩峥）前置位点P6观察，但逻辑单薄。P6（周棠）反指P5狼面最高，理由是发言没形成链条。我作为后置位，需要回应P1的查验，并观察P6对P1硬信息的反应。P6的发言聚焦于P5，但回避了P1查验结果带来的信息压力，其站边和逻辑链条存在断裂，所以目前怀疑度最高。"
+        },
+        {
+          "day": 1,
+          "player_id": 3,
+          "speech": "P3（林昭白·手术灯）: 先处理高危点。我先按风险分诊式推理拆一下，P6 的票型和发言节奏不在一条线上。会主动给出优先级 这一轮我不会把话说满，但会先把 P6 放进第一狼坑。 如果有人跳信息位，我会看他的验人链和投票链能不能互相咬合，不吃单边归票。",
+          "public_reason": "公开发言给出票型和怀疑对象"
+        },
+        {
+          "day": 1,
+          "player_id": 4,
+          "speech": "P4（唐栀雨·旧书签）: 我翻了翻前面的发言记录，有个细节有点硌手。P5（韩峥）最初点P6观察，P6（周棠）立刻反指P5狼面最高，理由是发言没形成链条。我记得P6原话是‘按公开信息打，记谁给谁递过话’，但接下来的指认其实没引用任何具体递话细节，这个逻辑断点让我停了一下。P1（沈砚舟）跳查验给P3，要求大家回看P5和P6的站边，P2（许明澜）也点P6狼面最高。P3（林昭白）作为被查杀的焦点，发言重点放在P6身上，说‘票型和发言节奏不在一条线上’。",
+          "public_reason": "第一天平安夜，场上出现P1的查验指认P3为狼。我需要对照每位玩家的发言原话和逻辑链条。P6在P5点其观察后立刻反指，但理由笼统；P1给硬信息后，P6继续回避对查验的回应；P3作为被查杀者，不自证而是转移焦点到P6。这些细节构成我当前怀疑的基础：P3第一狼坑，P6备选。"
+        }
+      ],
+      "public_votes": [
+        {
+          "day": 1,
+          "voter_id": 1,
+          "target_id": 6,
+          "public_reason": "我先把账摊开。我跳了预言家，给P3发查杀。发言圈一圈下来，P3作为焦点，不自证，转火P6。P2、P4也点P6。P6的发言有断链：他说‘记谁给谁递过话’，但没举出任何具体细节。P1（我）给硬信息后，P6没回应查验压力，继续打P5。这个逻辑链条对不上。今天出P6，看清他的身份。"
+        },
+        {
+          "day": 1,
+          "voter_id": 2,
+          "target_id": 6,
+          "public_reason": "P1给了查验P3的硬信息，但P3作为焦点，没有自证，反而转火P6，这不符合好人的行为逻辑。P6在发言中声称‘按公开信息打，记谁给谁递过话’，但随后对P5的指认没有引用任何具体细节，这个逻辑断点让他的发言链条显得不完整。P1查验后，P6继续回避对查验的回应，坚持打P5，这种回避查验压力的行为加深了我的怀疑。今天出P6，可以看清他的身份，并帮助验证P1查验的真伪。"
+        },
+        {
+          "day": 1,
+          "voter_id": 3,
+          "target_id": 6,
+          "public_reason": "这个症状不对，我投给 P6：按风险分诊式推理看，他的公开行为最可疑。P6在发言中声称‘按公开信息打，记谁给谁递过话’，但随后的指认并没有引用任何具体细节，这是明显的逻辑断链。P1给出查验硬信息后，P6没有回应查验压力，继续打P5，这种回避行为在风险评估里属于高危信号。P2和P1的投票也指向P6，票型集中。今天出P6，能看清他的身份，也能验证P1查验的真伪。"
+        },
+        {
+          "day": 1,
+          "voter_id": 4,
+          "target_id": 6,
+          "public_reason": "我翻了翻发言记录，这个细节有点硌手。P6（周棠）原话是‘按公开信息打，记谁给谁递过话’，但接下来指认P5时，没有引用任何具体的递话细节，这个逻辑断点让我停了一下。P1跳查验给P3后，P6的发言继续聚焦P5，没有回应查验带来的信息压力。P3作为被查杀焦点，发言也是转火P6，而不是自证。对照票型，P1、P2、P3都投了P6，票型集中。今天出P6，可以看清他的身份，也方便明天盘P1查验的真伪。我先不把话说死，但这个链条需要今天拆一拆。"
+        },
+        {
+          "day": 1,
+          "voter_id": 5,
+          "target_id": 6,
+          "public_reason": "正面给答案，我投给 P6：按对抗压力测试看，他的公开行为最可疑。P6说‘记谁给谁递过话’，但指认我时没举出任何具体细节，这是虚招。P1跳查验给P3后，P6不回应查验压力，继续打我，这躲拳躲得太明显。票型已经集中，今天必须看清他的身份。"
+        },
+        {
+          "day": 1,
+          "voter_id": 6,
+          "target_id": 5,
+          "public_reason": "谁给谁递了台阶，我投给 P5：按关系网推理看，他的公开行为最可疑。P5一开始就点我需要重点观察，但他自己说‘别把推测说成确定信息’，可他自己对我的指认就是推测，没给具体链条。P1跳查验给P3后，P5跟着大家投我，没提查验的真伪，也没追问P3，这递台阶的味儿太明显了。票型已经集中，今天看清他的身份，明天再盘P1的查验。"
+        }
+      ],
+      "public_claims": [],
+      "announced_deaths": [
+        2,
+        3
+      ],
+      "current_speaker": 4,
+      "available_public_actions": [
+        "speech",
+        "vote"
+      ],
+      "public_timeline": [
+        {
+          "id": "0ff6dd99-059c-4d28-9e38-bfef89e868e8",
+          "day": 0,
+          "phase": "setup",
+          "event_type": "game_created",
+          "actor_id": null,
+          "target_id": null,
+          "public_payload": {
+            "num_players": 6
+          }
+        },
+        {
+          "id": "c1c1f700-0105-4643-8879-5a8c02a6810a",
+          "day": 1,
+          "phase": "night_start",
+          "event_type": "phase_changed",
+          "actor_id": null,
+          "target_id": null,
+          "public_payload": {
+            "phase": "night_start"
+          }
+        },
+        {
+          "id": "f7cfdc41-6e59-4325-b236-fa1dc603a789",
+          "day": 1,
+          "phase": "werewolf_kill",
+          "event_type": "phase_changed",
+          "actor_id": null,
+          "target_id": null,
+          "public_payload": {
+            "phase": "werewolf_kill"
+          }
+        },
+        {
+          "id": "980ae681-45ed-4e42-93f9-0b7e9b6344ed",
+          "day": 1,
+          "phase": "werewolf_kill",
+          "event_type": "night_kill_selected",
+          "actor_id": null,
+          "target_id": null,
+          "public_payload": {
+            "night_action": "resolved_hidden"
+          }
+        },
+        {
+          "id": "86f2c192-1114-4ad2-8e64-bfe0801721b5",
+          "day": 1,
+          "phase": "seer_check",
+          "event_type": "phase_changed",
+          "actor_id": null,
+          "target_id": null,
+          "public_payload": {
+            "phase": "seer_check"
+          }
+        },
+        {
+          "id": "4a1949f3-d698-4fa1-8b77-3714b193cf32",
+          "day": 1,
+          "phase": "seer_check",
+          "event_type": "seer_checked",
+          "actor_id": null,
+          "target_id": null,
+          "public_payload": {
+            "night_action": "seer_check_hidden"
+          }
+        },
+        {
+          "id": "31f1cf3e-3ca4-4745-9e72-321093117ec4",
+          "day": 1,
+          "phase": "witch_action",
+          "event_type": "phase_changed",
+          "actor_id": null,
+          "target_id": null,
+          "public_payload": {
+            "phase": "witch_action"
+          }
+        },
+        {
+          "id": "24686dde-d7c7-4214-bb4e-5dbcf00de18b",
+          "day": 1,
+          "phase": "witch_action",
+          "event_type": "witch_used_medicine",
+          "actor_id": null,
+          "target_id": null,
+          "public_payload": {
+            "night_action": "witch_action_hidden"
+          }
+        },
+        {
+          "id": "ceaefd3c-b175-45e4-b12c-4255cd2679d6",
+          "day": 1,
+          "phase": "night_resolution",
+          "event_type": "phase_changed",
+          "actor_id": null,
+          "target_id": null,
+          "public_payload": {
+            "phase": "night_resolution"
+          }
+        },
+        {
+          "id": "fe1de35b-f0bc-4dd3-929b-0c1f59e35bfe",
+          "day": 1,
+          "phase": "win_check",
+          "event_type": "phase_changed",
+          "actor_id": null,
+          "target_id": null,
+          "public_payload": {
+            "phase": "win_check"
+          }
+        },
+        {
+          "id": "57f3bb0c-af13-4e24-8344-be47be274f25",
+          "day": 1,
+          "phase": "day_announcement",
+          "event_type": "phase_changed",
+          "actor_id": null,
+          "target_id": null,
+          "public_payload": {
+            "phase": "day_announcement"
+          }
+        },
+        {
+          "id": "1df88104-55e4-4844-a360-288e810579ca",
+          "day": 1,
+          "phase": "day_announcement",
+          "event_type": "day_announced",
+          "actor_id": null,
+          "target_id": null,
+          "public_payload": {
+            "announced_deaths": []
+          }
+        },
+        {
+          "id": "30b55798-d68f-4267-994d-099097e04d11",
+          "day": 1,
+          "phase": "speech",
+          "event_type": "phase_changed",
+          "actor_id": null,
+          "target_id": null,
+          "public_payload": {
+            "phase": "speech"
+          }
+        },
+        {
+          "id": "5f4c1ea7-e4e8-4a0c-b912-1399e943da23",
+          "day": 1,
+          "phase": "speech",
+          "event_type": "speech_added",
+          "actor_id": 5,
+          "target_id": null,
+          "public_payload": {
+            "day": 1,
+            "player_id": 5,
+            "speech": "P5（韩峥·拳馆老韩）: 别躲拳。我更关注场上的发言逻辑，P6 的位置需要重点观察。会保护自己认定的好人 别把推测说成确定信息。",
+            "public_reason": "第一天平安夜，需要通过发言观察行为逻辑。P6 在后置位，可能掌握更多信息，需要重点观察其发言是否回避问题或强行站边。保护我认定的好人，但反对将推测说成确定信息。"
+          }
+        },
+        {
+          "id": "97260a9b-f8d2-480b-a375-827143546ad0",
+          "day": 1,
+          "phase": "speech",
+          "event_type": "speech_added",
+          "actor_id": 6,
+          "target_id": null,
+          "public_payload": {
+            "day": 1,
+            "player_id": 6,
+            "speech": "P6（周棠·棠姨）: 这话我听着不踏实。我是按公开信息打，记谁给谁递过话。。目前 P5 的狼面最高，因为他的发言和投票没有形成稳定链条。",
+            "public_reason": "第一天平安夜，场上信息不多。P5（韩峥）上一轮发言点我需要重点观察，但他的发言逻辑本身缺乏支撑，没有形成可以验证的链条。我作为后置位，需要回应这个指向并观察他的反应。目前公开信息里，P5是唯一发言且未形成稳定逻辑线的人，所以怀疑度最高。"
+          }
+        },
+        {
+          "id": "6d2af660-e045-41d8-826b-88acf4a373c6",
+          "day": 1,
+          "phase": "speech",
+          "event_type": "speech_added",
+          "actor_id": 1,
+          "target_id": null,
+          "public_payload": {
+            "day": 1,
+            "player_id": 1,
+            "speech": "P1（沈砚舟·冷茶）: 我先把账摊开。目前场上发言两位。P5（韩峥）：点P6位置要观察。P6（周棠）：反指P5狼面最高，理由是发言没形成链条。我作为前置位，先复述这个链条。我摊牌给硬信息，P3 是狼人。这不是直觉，是我的查验结果；接下来请围绕这个结果回看 P6 的站边。P6质疑P5，但没给新信息。P5点P6，逻辑单薄。别急着归票，先看链条。今天出P3。",
+            "public_reason": "第一天平安夜，我作为前置位发言。复述P5和P6的发言焦点：P5点P6观察，P6反指P5。我作为查验者，给出硬信息P3是狼人。要求后续发言围绕这个查验结果，回看P5和P6的站边逻辑。"
+          }
+        },
+        {
+          "id": "17486ab3-95ba-43ea-bf3c-41776202f068",
+          "day": 1,
+          "phase": "speech",
+          "event_type": "speech_added",
+          "actor_id": 2,
+          "target_id": null,
+          "public_payload": {
+            "day": 1,
+            "player_id": 2,
+            "speech": "P2（许明澜·夜班主持）: 我听到一个停顿。我是按公开信息打，记住每个人被追问时的第一句话。。目前 P6 的狼面最高，因为他的发言和投票没有形成稳定链条。",
+            "public_reason": "第一天平安夜，场上信息不多。P1（沈砚舟）给出了查验P3是狼人的硬信息，并要求后续发言围绕这个结果回看P5和P6的站边。P5（韩峥）前置位点P6观察，但逻辑单薄。P6（周棠）反指P5狼面最高，理由是发言没形成链条。我作为后置位，需要回应P1的查验，并观察P6对P1硬信息的反应。P6的发言聚焦于P5，但回避了P1查验结果带来的信息压力，其站边和逻辑链条存在断裂，所以目前怀疑度最高。"
+          }
+        },
+        {
+          "id": "7c0740fb-1fcd-455d-adb3-d44e53d9e6fa",
+          "day": 1,
+          "phase": "speech",
+          "event_type": "speech_added",
+          "actor_id": 3,
+          "target_id": null,
+          "public_payload": {
+            "day": 1,
+            "player_id": 3,
+            "speech": "P3（林昭白·手术灯）: 先处理高危点。我先按风险分诊式推理拆一下，P6 的票型和发言节奏不在一条线上。会主动给出优先级 这一轮我不会把话说满，但会先把 P6 放进第一狼坑。 如果有人跳信息位，我会看他的验人链和投票链能不能互相咬合，不吃单边归票。",
+            "public_reason": "公开发言给出票型和怀疑对象"
+          }
+        },
+        {
+          "id": "740ee3d4-4b4d-4162-af4d-e84df7cbb2f7",
+          "day": 1,
+          "phase": "speech",
+          "event_type": "speech_added",
+          "actor_id": 4,
+          "target_id": null,
+          "public_payload": {
+            "day": 1,
+            "player_id": 4,
+            "speech": "P4（唐栀雨·旧书签）: 我翻了翻前面的发言记录，有个细节有点硌手。P5（韩峥）最初点P6观察，P6（周棠）立刻反指P5狼面最高，理由是发言没形成链条。我记得P6原话是‘按公开信息打，记谁给谁递过话’，但接下来的指认其实没引用任何具体递话细节，这个逻辑断点让我停了一下。P1（沈砚舟）跳查验给P3，要求大家回看P5和P6的站边，P2（许明澜）也点P6狼面最高。P3（林昭白）作为被查杀的焦点，发言重点放在P6身上，说‘票型和发言节奏不在一条线上’。",
+            "public_reason": "第一天平安夜，场上出现P1的查验指认P3为狼。我需要对照每位玩家的发言原话和逻辑链条。P6在P5点其观察后立刻反指，但理由笼统；P1给硬信息后，P6继续回避对查验的回应；P3作为被查杀者，不自证而是转移焦点到P6。这些细节构成我当前怀疑的基础：P3第一狼坑，P6备选。"
+          }
+        },
+        {
+          "id": "43ed7190-462a-4873-94d2-feb7c809c8b7",
+          "day": 1,
+          "phase": "vote",
+          "event_type": "phase_changed",
+          "actor_id": null,
+          "target_id": null,
+          "public_payload": {
+            "phase": "vote"
+          }
+        },
+        {
+          "id": "cb4f87c8-2b85-4cf7-988f-ae9c97cd38f3",
+          "day": 1,
+          "phase": "vote",
+          "event_type": "vote_cast",
+          "actor_id": 1,
+          "target_id": 6,
+          "public_payload": {
+            "day": 1,
+            "voter_id": 1,
+            "target_id": 6,
+            "public_reason": "我先把账摊开。我跳了预言家，给P3发查杀。发言圈一圈下来，P3作为焦点，不自证，转火P6。P2、P4也点P6。P6的发言有断链：他说‘记谁给谁递过话’，但没举出任何具体细节。P1（我）给硬信息后，P6没回应查验压力，继续打P5。这个逻辑链条对不上。今天出P6，看清他的身份。"
+          }
+        },
+        {
+          "id": "fb57983d-ae0b-4694-89e1-b35937713a3d",
+          "day": 1,
+          "phase": "vote",
+          "event_type": "vote_cast",
+          "actor_id": 2,
+          "target_id": 6,
+          "public_payload": {
+            "day": 1,
+            "voter_id": 2,
+            "target_id": 6,
+            "public_reason": "P1给了查验P3的硬信息，但P3作为焦点，没有自证，反而转火P6，这不符合好人的行为逻辑。P6在发言中声称‘按公开信息打，记谁给谁递过话’，但随后对P5的指认没有引用任何具体细节，这个逻辑断点让他的发言链条显得不完整。P1查验后，P6继续回避对查验的回应，坚持打P5，这种回避查验压力的行为加深了我的怀疑。今天出P6，可以看清他的身份，并帮助验证P1查验的真伪。"
+          }
+        },
+        {
+          "id": "24c852a2-15f5-4111-b9a0-ada3aeac17d0",
+          "day": 1,
+          "phase": "vote",
+          "event_type": "vote_cast",
+          "actor_id": 3,
+          "target_id": 6,
+          "public_payload": {
+            "day": 1,
+            "voter_id": 3,
+            "target_id": 6,
+            "public_reason": "这个症状不对，我投给 P6：按风险分诊式推理看，他的公开行为最可疑。P6在发言中声称‘按公开信息打，记谁给谁递过话’，但随后的指认并没有引用任何具体细节，这是明显的逻辑断链。P1给出查验硬信息后，P6没有回应查验压力，继续打P5，这种回避行为在风险评估里属于高危信号。P2和P1的投票也指向P6，票型集中。今天出P6，能看清他的身份，也能验证P1查验的真伪。"
+          }
+        },
+        {
+          "id": "06163e6c-8a13-4e5c-8a71-f9ec9fbfa109",
+          "day": 1,
+          "phase": "vote",
+          "event_type": "vote_cast",
+          "actor_id": 4,
+          "target_id": 6,
+          "public_payload": {
+            "day": 1,
+            "voter_id": 4,
+            "target_id": 6,
+            "public_reason": "我翻了翻发言记录，这个细节有点硌手。P6（周棠）原话是‘按公开信息打，记谁给谁递过话’，但接下来指认P5时，没有引用任何具体的递话细节，这个逻辑断点让我停了一下。P1跳查验给P3后，P6的发言继续聚焦P5，没有回应查验带来的信息压力。P3作为被查杀焦点，发言也是转火P6，而不是自证。对照票型，P1、P2、P3都投了P6，票型集中。今天出P6，可以看清他的身份，也方便明天盘P1查验的真伪。我先不把话说死，但这个链条需要今天拆一拆。"
+          }
+        },
+        {
+          "id": "f8630d65-3b48-42d8-9a1b-16728db19818",
+          "day": 1,
+          "phase": "vote",
+          "event_type": "vote_cast",
+          "actor_id": 5,
+          "target_id": 6,
+          "public_payload": {
+            "day": 1,
+            "voter_id": 5,
+            "target_id": 6,
+            "public_reason": "正面给答案，我投给 P6：按对抗压力测试看，他的公开行为最可疑。P6说‘记谁给谁递过话’，但指认我时没举出任何具体细节，这是虚招。P1跳查验给P3后，P6不回应查验压力，继续打我，这躲拳躲得太明显。票型已经集中，今天必须看清他的身份。"
+          }
+        },
+        {
+          "id": "f815aba9-305c-4582-bd23-1d3d54184fc6",
+          "day": 1,
+          "phase": "vote",
+          "event_type": "vote_cast",
+          "actor_id": 6,
+          "target_id": 5,
+          "public_payload": {
+            "day": 1,
+            "voter_id": 6,
+            "target_id": 5,
+            "public_reason": "谁给谁递了台阶，我投给 P5：按关系网推理看，他的公开行为最可疑。P5一开始就点我需要重点观察，但他自己说‘别把推测说成确定信息’，可他自己对我的指认就是推测，没给具体链条。P1跳查验给P3后，P5跟着大家投我，没提查验的真伪，也没追问P3，这递台阶的味儿太明显了。票型已经集中，今天看清他的身份，明天再盘P1的查验。"
+          }
+        },
+        {
+          "id": "a18c970b-3d34-4616-9254-1d70215502ba",
+          "day": 1,
+          "phase": "exile_resolution",
+          "event_type": "phase_changed",
+          "actor_id": null,
+          "target_id": null,
+          "public_payload": {
+            "phase": "exile_resolution"
+          }
+        },
+        {
+          "id": "c8989e6f-b1ee-4155-a946-1c8b5ad7b0e0",
+          "day": 1,
+          "phase": "exile_resolution",
+          "event_type": "player_died",
+          "actor_id": null,
+          "target_id": 6,
+          "public_payload": {
+            "target_id": 6,
+            "reason": "exile"
+          }
+        },
+        {
+          "id": "880edcb8-5aeb-46c5-8ff5-52df7a647c4b",
+          "day": 1,
+          "phase": "exile_resolution",
+          "event_type": "player_exiled",
+          "actor_id": null,
+          "target_id": 6,
+          "public_payload": {
+            "target_id": 6
+          }
+        },
+        {
+          "id": "c0bba6ed-29f6-4bc7-9dc2-9d3cc6064b91",
+          "day": 1,
+          "phase": "last_words",
+          "event_type": "phase_changed",
+          "actor_id": null,
+          "target_id": null,
+          "public_payload": {
+            "phase": "last_words"
+          }
+        },
+        {
+          "id": "1c833c5f-6946-4a07-b3ca-f12683e8e749",
+          "day": 1,
+          "phase": "last_words",
+          "event_type": "last_words_spoken",
+          "actor_id": 6,
+          "target_id": null,
+          "public_payload": {
+            "day": 1,
+            "player_id": 6,
+            "speech": "P6（周棠·棠姨）: 这茶喝到最后一口了，我把话摊开说。别把人情当逻辑。我是好人，平民一个，按公开信息打。P5一开始就点我观察，但自己没给硬链条，P1跳查验后，他跟着大流投我，没追问查验真伪，也没转火查杀目标P3，这递台阶的味儿，你们自己品。票型集中，你们看清我身份了，明天再盘P1的查验，好人别被情绪绑架，关系网捋清楚再投。",
+            "public_reason": "作为被投票出局的玩家，在遗言阶段根据公开信息澄清自己的好人身份，并提醒好人阵营关注P5的投票行为和P1查验的后续验证，避免好人被误导。"
+          }
+        },
+        {
+          "id": "65559147-cfdc-414b-a6c9-5676a3ff1ec7",
+          "day": 1,
+          "phase": "exile_resolution",
+          "event_type": "phase_changed",
+          "actor_id": null,
+          "target_id": null,
+          "public_payload": {
+            "phase": "exile_resolution"
+          }
+        },
+        {
+          "id": "398876ea-3280-43c0-a23c-7fcbb9cef344",
+          "day": 1,
+          "phase": "win_check",
+          "event_type": "phase_changed",
+          "actor_id": null,
+          "target_id": null,
+          "public_payload": {
+            "phase": "win_check"
+          }
+        },
+        {
+          "id": "f9dcee4a-96a9-40c4-be0c-358903e71d25",
+          "day": 2,
+          "phase": "night_start",
+          "event_type": "phase_changed",
+          "actor_id": null,
+          "target_id": null,
+          "public_payload": {
+            "phase": "night_start"
+          }
+        },
+        {
+          "id": "b79d4e93-356f-4f4c-aef4-a84ec4c5fd9a",
+          "day": 2,
+          "phase": "werewolf_kill",
+          "event_type": "phase_changed",
+          "actor_id": null,
+          "target_id": null,
+          "public_payload": {
+            "phase": "werewolf_kill"
+          }
+        },
+        {
+          "id": "08785522-7795-445d-bfa9-2944fee623f1",
+          "day": 2,
+          "phase": "werewolf_kill",
+          "event_type": "night_kill_selected",
+          "actor_id": null,
+          "target_id": null,
+          "public_payload": {
+            "night_action": "resolved_hidden"
+          }
+        },
+        {
+          "id": "22430bca-777e-4247-98d9-987d809d99bd",
+          "day": 2,
+          "phase": "seer_check",
+          "event_type": "phase_changed",
+          "actor_id": null,
+          "target_id": null,
+          "public_payload": {
+            "phase": "seer_check"
+          }
+        },
+        {
+          "id": "5790fb16-32d1-400b-82dc-ef7336da42c4",
+          "day": 2,
+          "phase": "seer_check",
+          "event_type": "seer_checked",
+          "actor_id": null,
+          "target_id": null,
+          "public_payload": {
+            "night_action": "seer_check_hidden"
+          }
+        },
+        {
+          "id": "adc8f8da-dd39-45fb-822c-c395fb5ecf3d",
+          "day": 2,
+          "phase": "witch_action",
+          "event_type": "phase_changed",
+          "actor_id": null,
+          "target_id": null,
+          "public_payload": {
+            "phase": "witch_action"
+          }
+        },
+        {
+          "id": "94d4aa8f-8a28-4969-8ecd-cf4f368e28db",
+          "day": 2,
+          "phase": "witch_action",
+          "event_type": "witch_used_medicine",
+          "actor_id": null,
+          "target_id": null,
+          "public_payload": {
+            "night_action": "witch_action_hidden"
+          }
+        },
+        {
+          "id": "298ea930-9157-4052-bf79-b9f06e0beb27",
+          "day": 2,
+          "phase": "night_resolution",
+          "event_type": "phase_changed",
+          "actor_id": null,
+          "target_id": null,
+          "public_payload": {
+            "phase": "night_resolution"
+          }
+        },
+        {
+          "id": "d7691a65-dee5-4f5f-864c-b7425c97e051",
+          "day": 2,
+          "phase": "night_resolution",
+          "event_type": "player_died",
+          "actor_id": null,
+          "target_id": 2,
+          "public_payload": {
+            "target_id": 2,
+            "reason": "night_kill"
+          }
+        },
+        {
+          "id": "c4e3e45f-c670-4060-9924-7950638e37b8",
+          "day": 2,
+          "phase": "night_resolution",
+          "event_type": "player_died",
+          "actor_id": null,
+          "target_id": 3,
+          "public_payload": {
+            "target_id": 3,
+            "reason": "poison"
+          }
+        },
+        {
+          "id": "522efbaf-9daf-4a83-b9bd-35b3a164acc4",
+          "day": 2,
+          "phase": "win_check",
+          "event_type": "phase_changed",
+          "actor_id": null,
+          "target_id": null,
+          "public_payload": {
+            "phase": "win_check"
+          }
+        },
+        {
+          "id": "f51410d1-febc-4c44-a899-6758cfcc5c3a",
+          "day": 2,
+          "phase": "day_announcement",
+          "event_type": "phase_changed",
+          "actor_id": null,
+          "target_id": null,
+          "public_payload": {
+            "phase": "day_announcement"
+          }
+        },
+        {
+          "id": "01c03a1d-c904-4c3b-aec4-7369021ba7db",
+          "day": 2,
+          "phase": "day_announcement",
+          "event_type": "day_announced",
+          "actor_id": null,
+          "target_id": null,
+          "public_payload": {
+            "announced_deaths": [
+              2,
+              3
+            ]
+          }
+        },
+        {
+          "id": "b187c6de-e54f-402c-94d9-ed4df2ec1f21",
+          "day": 2,
+          "phase": "last_words",
+          "event_type": "phase_changed",
+          "actor_id": null,
+          "target_id": null,
+          "public_payload": {
+            "phase": "last_words"
+          }
+        },
+        {
+          "id": "20b65554-0383-4861-a330-6296350f84b3",
+          "day": 2,
+          "phase": "last_words",
+          "event_type": "last_words_spoken",
+          "actor_id": 2,
+          "target_id": null,
+          "public_payload": {
+            "day": 2,
+            "player_id": 2,
+            "speech": "P2（许明澜·夜班主持）: 把话说完整一点。我是平民，根据公开信息判断 P5 最可疑。请好人阵营继续推进。",
+            "public_reason": "遗言"
+          }
+        },
+        {
+          "id": "cb63251f-d782-49d5-8554-0ea45cde42f1",
+          "day": 2,
+          "phase": "day_announcement",
+          "event_type": "phase_changed",
+          "actor_id": null,
+          "target_id": null,
+          "public_payload": {
+            "phase": "day_announcement"
+          }
+        },
+        {
+          "id": "bad578b5-f135-4455-8d6b-3b3073b79a06",
+          "day": 2,
+          "phase": "last_words",
+          "event_type": "phase_changed",
+          "actor_id": null,
+          "target_id": null,
+          "public_payload": {
+            "phase": "last_words"
+          }
+        },
+        {
+          "id": "bc3e67bd-7842-454a-9885-247f449c2cd9",
+          "day": 2,
+          "phase": "last_words",
+          "event_type": "last_words_spoken",
+          "actor_id": 3,
+          "target_id": null,
+          "public_payload": {
+            "day": 2,
+            "player_id": 3,
+            "speech": "P3（林昭白·手术灯）: 别把小伤当主因。我站好人视角，P5 的逻辑链有问题。希望好人能看清局势。",
+            "public_reason": "遗言"
+          }
+        },
+        {
+          "id": "7ec7d709-4050-46ed-8bc1-c1e234ac2795",
+          "day": 2,
+          "phase": "day_announcement",
+          "event_type": "phase_changed",
+          "actor_id": null,
+          "target_id": null,
+          "public_payload": {
+            "phase": "day_announcement"
+          }
+        },
+        {
+          "id": "5d20779c-d3c1-4b19-a110-ce16b3704c66",
+          "day": 2,
+          "phase": "speech",
+          "event_type": "phase_changed",
+          "actor_id": null,
+          "target_id": null,
+          "public_payload": {
+            "phase": "speech"
+          }
+        }
+      ],
+      "public_memory_view": {
+        "speeches": [],
+        "votes": [],
+        "deaths": [],
+        "public_events": [],
+        "revealed_claims": [],
+        "suspicion_notes": [],
+        "day_discussion_history": []
+      }
+    },
+    "private": {
+      "self_player_id": 4,
+      "self_role": "werewolf",
+      "self_faction": "wolf",
+      "self_alive": true,
+      "own_action_history": [
+        {
+          "day": 1,
+          "phase": "werewolf_kill",
+          "action": {
+            "action_type": "werewolf_kill",
+            "target_player_id": 1,
+            "speech": null,
+            "vote_target": null,
+            "skill_action": null,
+            "confidence": 0.7,
+            "public_reason": "",
+            "private_decision_summary": "P3指出P1为1号位，承担较大归票压力，可能被神职选择或形成首置位发言优势。第一晚无其他信息，优先击杀高威胁位置，与狼队友P3形成共识。",
+            "evidence_refs": [
+              "wolf_team_private_chat"
+            ],
+            "risk_assessment": "低风险，首夜击杀1号位符合常规高威胁位置逻辑，不易暴露狼队意图。",
+            "expected_team_benefit": "移除可能承担归票压力或拥有发言优势的好人，削弱好人组织力。"
+          },
+          "decision_contract": {
+            "contract_version": "agent-io/v1",
+            "envelope_id": "d8e9fbbf-45c7-4717-a00c-8b9609c6eba6",
+            "input_envelope_id": "a504f0e9-691c-4501-a445-d9b8cf00476c",
+            "game_id": "522a8447-c374-47f5-8a3f-5913fab3ed3a",
+            "player_id": 4,
+            "day": 1,
+            "phase": "werewolf_kill",
+            "private_intent": {
+              "action_type": "werewolf_kill",
+              "target_player_id": 1,
+              "vote_target": null,
+              "skill_action": null,
+              "confidence": 0.7,
+              "rationale_summary": "P3指出P1为1号位，承担较大归票压力，可能被神职选择或形成首置位发言优势。第一晚无其他信息，优先击杀高威胁位置，与狼队友P3形成共识。",
+              "evidence_refs": [
+                {
+                  "source": "wolf_team_private_chat",
+                  "visibility": "public",
+                  "player_id": null,
+                  "target_player_id": null,
+                  "day": null,
+                  "event_type": null,
+                  "ref_id": null,
+                  "summary": "wolf team private chat"
+                }
+              ],
+              "intent_tags": [
+                "werewolf_kill",
+                "targeted"
+              ]
+            },
+            "public_utterance": {
+              "speech": null,
+              "public_reason": "",
+              "focus_player_ids": [
+                1
+              ],
+              "evidence_refs": [
+                {
+                  "source": "wolf_team_private_chat",
+                  "visibility": "public",
+                  "player_id": null,
+                  "target_player_id": null,
+                  "day": null,
+                  "event_type": null,
+                  "ref_id": null,
+                  "summary": "wolf team private chat"
+                }
+              ],
+              "tone": "roleplay_consistent",
+              "claim_type": "none"
+            },
+            "executable_command": {
+              "action_type": "werewolf_kill",
+              "target_player_id": 1,
+              "vote_target": null,
+              "skill_action": null
+            },
+            "policy_checks": [
+              {
+                "policy_name": "rule_executor.legality",
+                "passed": true,
+                "severity": "info",
+                "reason": "",
+                "repaired": false
+              }
+            ],
+            "final_action": {
+              "action_type": "werewolf_kill",
+              "target_player_id": 1,
+              "speech": null,
+              "vote_target": null,
+              "skill_action": null,
+              "confidence": 0.7,
+              "public_reason": "",
+              "private_decision_summary": "P3指出P1为1号位，承担较大归票压力，可能被神职选择或形成首置位发言优势。第一晚无其他信息，优先击杀高威胁位置，与狼队友P3形成共识。",
+              "evidence_refs": [
+                "wolf_team_private_chat"
+              ],
+              "risk_assessment": "低风险，首夜击杀1号位符合常规高威胁位置逻辑，不易暴露狼队意图。",
+              "expected_team_benefit": "移除可能承担归票压力或拥有发言优势的好人，削弱好人组织力。"
+            },
+            "repair_count": 0,
+            "fallback_used": false
+          },
+          "fallback_used": false,
+          "repair_count": 0
+        },
+        {
+          "day": 1,
+          "phase": "speech",
+          "action": {
+            "action_type": "speech",
+            "target_player_id": null,
+            "speech": "P4（唐栀雨·旧书签）: 我翻了翻前面的发言记录，有个细节有点硌手。P5（韩峥）最初点P6观察，P6（周棠）立刻反指P5狼面最高，理由是发言没形成链条。我记得P6原话是‘按公开信息打，记谁给谁递过话’，但接下来的指认其实没引用任何具体递话细节，这个逻辑断点让我停了一下。P1（沈砚舟）跳查验给P3，要求大家回看P5和P6的站边，P2（许明澜）也点P6狼面最高。P3（林昭白）作为被查杀的焦点，发言重点放在P6身上，说‘票型和发言节奏不在一条线上’。我现在不急着把P1的单边查验当铁逻辑，但P3被点后不先自证、不质疑P1验人动机，而是直接拉P6下水，这个反应值得对照。P6在P1给硬信息后依然只盯P5，确实像在回避更大的信息压力。我目前第一狼坑放P3，P6作为备选观察。今天出P3的轮次我认可，但请大家记住，如果P3翻牌是好人，P6的嫌疑会骤升。我先不把话说死。",
+            "vote_target": null,
+            "skill_action": null,
+            "confidence": 0.72,
+            "public_reason": "第一天平安夜，场上出现P1的查验指认P3为狼。我需要对照每位玩家的发言原话和逻辑链条。P6在P5点其观察后立刻反指，但理由笼统；P1给硬信息后，P6继续回避对查验的回应；P3作为被查杀者，不自证而是转移焦点到P6。这些细节构成我当前怀疑的基础：P3第一狼坑，P6备选。",
+            "private_decision_summary": "werewolf speech by 唐栀雨 using 文本细读式推理; target P6",
+            "evidence_refs": [
+              "public_speeches",
+              "public_votes"
+            ],
+            "risk_assessment": "中等风险，支持出P3但保留P6狼坑，避免单边归票；若P3为好人则P6嫌疑大增",
+            "expected_team_benefit": "推动P3出局，同时为P6后续施加压力，优化狼队白天轮次"
+          },
+          "decision_contract": {
+            "contract_version": "agent-io/v1",
+            "envelope_id": "2586aa79-ad73-4a89-99bc-30142b58c680",
+            "input_envelope_id": "0bab7a66-e8a7-476e-bf1f-0ba929167dca",
+            "game_id": "522a8447-c374-47f5-8a3f-5913fab3ed3a",
+            "player_id": 4,
+            "day": 1,
+            "phase": "speech",
+            "private_intent": {
+              "action_type": "speech",
+              "target_player_id": null,
+              "vote_target": null,
+              "skill_action": null,
+              "confidence": 0.72,
+              "rationale_summary": "werewolf speech by 唐栀雨 using 文本细读式推理; target P6",
+              "evidence_refs": [
+                {
+                  "source": "public_speeches",
+                  "visibility": "public",
+                  "player_id": null,
+                  "target_player_id": null,
+                  "day": null,
+                  "event_type": null,
+                  "ref_id": null,
+                  "summary": "public speeches"
+                },
+                {
+                  "source": "public_votes",
+                  "visibility": "public",
+                  "player_id": null,
+                  "target_player_id": null,
+                  "day": null,
+                  "event_type": null,
+                  "ref_id": null,
+                  "summary": "public votes"
+                }
+              ],
+              "intent_tags": [
+                "speech",
+                "has_public_speech"
+              ]
+            },
+            "public_utterance": {
+              "speech": "P4（唐栀雨·旧书签）: 我翻了翻前面的发言记录，有个细节有点硌手。P5（韩峥）最初点P6观察，P6（周棠）立刻反指P5狼面最高，理由是发言没形成链条。我记得P6原话是‘按公开信息打，记谁给谁递过话’，但接下来的指认其实没引用任何具体递话细节，这个逻辑断点让我停了一下。P1（沈砚舟）跳查验给P3，要求大家回看P5和P6的站边，P2（许明澜）也点P6狼面最高。P3（林昭白）作为被查杀的焦点，发言重点放在P6身上，说‘票型和发言节奏不在一条线上’。我现在不急着把P1的单边查验当铁逻辑，但P3被点后不先自证、不质疑P1验人动机，而是直接拉P6下水，这个反应值得对照。P6在P1给硬信息后依然只盯P5，确实像在回避更大的信息压力。我目前第一狼坑放P3，P6作为备选观察。今天出P3的轮次我认可，但请大家记住，如果P3翻牌是好人，P6的嫌疑会骤升。我先不把话说死。",
+              "public_reason": "第一天平安夜，场上出现P1的查验指认P3为狼。我需要对照每位玩家的发言原话和逻辑链条。P6在P5点其观察后立刻反指，但理由笼统；P1给硬信息后，P6继续回避对查验的回应；P3作为被查杀者，不自证而是转移焦点到P6。这些细节构成我当前怀疑的基础：P3第一狼坑，P6备选。",
+              "focus_player_ids": [],
+              "evidence_refs": [
+                {
+                  "source": "public_speeches",
+                  "visibility": "public",
+                  "player_id": null,
+                  "target_player_id": null,
+                  "day": null,
+                  "event_type": null,
+                  "ref_id": null,
+                  "summary": "public speeches"
+                },
+                {
+                  "source": "public_votes",
+                  "visibility": "public",
+                  "player_id": null,
+                  "target_player_id": null,
+                  "day": null,
+                  "event_type": null,
+                  "ref_id": null,
+                  "summary": "public votes"
+                }
+              ],
+              "tone": "roleplay_consistent",
+              "claim_type": "none"
+            },
+            "executable_command": {
+              "action_type": "speech",
+              "target_player_id": null,
+              "vote_target": null,
+              "skill_action": null
+            },
+            "policy_checks": [
+              {
+                "policy_name": "agent_io.public_input_isolation",
+                "passed": true,
+                "severity": "info",
+                "reason": "",
+                "repaired": false
+              },
+              {
+                "policy_name": "rule_executor.legality",
+                "passed": true,
+                "severity": "info",
+                "reason": "",
+                "repaired": false
+              }
+            ],
+            "final_action": {
+              "action_type": "speech",
+              "target_player_id": null,
+              "speech": "P4（唐栀雨·旧书签）: 我翻了翻前面的发言记录，有个细节有点硌手。P5（韩峥）最初点P6观察，P6（周棠）立刻反指P5狼面最高，理由是发言没形成链条。我记得P6原话是‘按公开信息打，记谁给谁递过话’，但接下来的指认其实没引用任何具体递话细节，这个逻辑断点让我停了一下。P1（沈砚舟）跳查验给P3，要求大家回看P5和P6的站边，P2（许明澜）也点P6狼面最高。P3（林昭白）作为被查杀的焦点，发言重点放在P6身上，说‘票型和发言节奏不在一条线上’。我现在不急着把P1的单边查验当铁逻辑，但P3被点后不先自证、不质疑P1验人动机，而是直接拉P6下水，这个反应值得对照。P6在P1给硬信息后依然只盯P5，确实像在回避更大的信息压力。我目前第一狼坑放P3，P6作为备选观察。今天出P3的轮次我认可，但请大家记住，如果P3翻牌是好人，P6的嫌疑会骤升。我先不把话说死。",
+              "vote_target": null,
+              "skill_action": null,
+              "confidence": 0.72,
+              "public_reason": "第一天平安夜，场上出现P1的查验指认P3为狼。我需要对照每位玩家的发言原话和逻辑链条。P6在P5点其观察后立刻反指，但理由笼统；P1给硬信息后，P6继续回避对查验的回应；P3作为被查杀者，不自证而是转移焦点到P6。这些细节构成我当前怀疑的基础：P3第一狼坑，P6备选。",
+              "private_decision_summary": "werewolf speech by 唐栀雨 using 文本细读式推理; target P6",
+              "evidence_refs": [
+                "public_speeches",
+                "public_votes"
+              ],
+              "risk_assessment": "中等风险，支持出P3但保留P6狼坑，避免单边归票；若P3为好人则P6嫌疑大增",
+              "expected_team_benefit": "推动P3出局，同时为P6后续施加压力，优化狼队白天轮次"
+            },
+            "repair_count": 0,
+            "fallback_used": false
+          },
+          "fallback_used": false,
+          "repair_count": 0
+        },
+        {
+          "day": 1,
+          "phase": "vote",
+          "action": {
+            "action_type": "vote",
+            "target_player_id": 6,
+            "speech": null,
+            "vote_target": 6,
+            "skill_action": null,
+            "confidence": 0.74,
+            "public_reason": "我翻了翻发言记录，这个细节有点硌手。P6（周棠）原话是‘按公开信息打，记谁给谁递过话’，但接下来指认P5时，没有引用任何具体的递话细节，这个逻辑断点让我停了一下。P1跳查验给P3后，P6的发言继续聚焦P5，没有回应查验带来的信息压力。P3作为被查杀焦点，发言也是转火P6，而不是自证。对照票型，P1、P2、P3都投了P6，票型集中。今天出P6，可以看清他的身份，也方便明天盘P1查验的真伪。我先不把话说死，但这个链条需要今天拆一拆。",
+            "private_decision_summary": "Werewolf vote follows shared wolf vote plan unless bus conditions are authorized.",
+            "evidence_refs": [
+              "belief_graph",
+              "public_votes"
+            ],
+            "risk_assessment": "目前P1、P2、P3已投P6，票型集中，若P5跟票则P6出局；若P5投其他人或平票，则进入平票PK，信息量依然足够。",
+            "expected_team_benefit": "集中票型，避免分票，今天出P6能给出明确信息，无论他是狼是神，都能帮助明天盘P1查验和P3的反应。"
+          },
+          "decision_contract": {
+            "contract_version": "agent-io/v1",
+            "envelope_id": "65f10926-1003-48e1-a93c-940b6c20aa66",
+            "input_envelope_id": "578b5615-e960-4315-a92f-51d6583958af",
+            "game_id": "522a8447-c374-47f5-8a3f-5913fab3ed3a",
+            "player_id": 4,
+            "day": 1,
+            "phase": "vote",
+            "private_intent": {
+              "action_type": "vote",
+              "target_player_id": 6,
+              "vote_target": 6,
+              "skill_action": null,
+              "confidence": 0.74,
+              "rationale_summary": "Werewolf vote follows shared wolf vote plan unless bus conditions are authorized.",
+              "evidence_refs": [
+                {
+                  "source": "belief_graph",
+                  "visibility": "system",
+                  "player_id": null,
+                  "target_player_id": null,
+                  "day": null,
+                  "event_type": null,
+                  "ref_id": null,
+                  "summary": "belief graph"
+                },
+                {
+                  "source": "public_votes",
+                  "visibility": "public",
+                  "player_id": null,
+                  "target_player_id": null,
+                  "day": null,
+                  "event_type": null,
+                  "ref_id": null,
+                  "summary": "public votes"
+                }
+              ],
+              "intent_tags": [
+                "vote",
+                "targeted"
+              ]
+            },
+            "public_utterance": {
+              "speech": null,
+              "public_reason": "我翻了翻发言记录，这个细节有点硌手。P6（周棠）原话是‘按公开信息打，记谁给谁递过话’，但接下来指认P5时，没有引用任何具体的递话细节，这个逻辑断点让我停了一下。P1跳查验给P3后，P6的发言继续聚焦P5，没有回应查验带来的信息压力。P3作为被查杀焦点，发言也是转火P6，而不是自证。对照票型，P1、P2、P3都投了P6，票型集中。今天出P6，可以看清他的身份，也方便明天盘P1查验的真伪。我先不把话说死，但这个链条需要今天拆一拆。",
+              "focus_player_ids": [
+                6
+              ],
+              "evidence_refs": [
+                {
+                  "source": "public_votes",
+                  "visibility": "public",
+                  "player_id": null,
+                  "target_player_id": null,
+                  "day": null,
+                  "event_type": null,
+                  "ref_id": null,
+                  "summary": "public votes"
+                }
+              ],
+              "tone": "roleplay_consistent",
+              "claim_type": "none"
+            },
+            "executable_command": {
+              "action_type": "vote",
+              "target_player_id": 6,
+              "vote_target": 6,
+              "skill_action": null
+            },
+            "policy_checks": [
+              {
+                "policy_name": "agent_io.public_input_isolation",
+                "passed": true,
+                "severity": "info",
+                "reason": "",
+                "repaired": false
+              },
+              {
+                "policy_name": "wolf_team.teammate_vote",
+                "passed": true,
+                "severity": "info",
+                "reason": "",
+                "repaired": false
+              },
+              {
+                "policy_name": "rule_executor.legality",
+                "passed": true,
+                "severity": "info",
+                "reason": "",
+                "repaired": false
+              }
+            ],
+            "final_action": {
+              "action_type": "vote",
+              "target_player_id": 6,
+              "speech": null,
+              "vote_target": 6,
+              "skill_action": null,
+              "confidence": 0.74,
+              "public_reason": "我翻了翻发言记录，这个细节有点硌手。P6（周棠）原话是‘按公开信息打，记谁给谁递过话’，但接下来指认P5时，没有引用任何具体的递话细节，这个逻辑断点让我停了一下。P1跳查验给P3后，P6的发言继续聚焦P5，没有回应查验带来的信息压力。P3作为被查杀焦点，发言也是转火P6，而不是自证。对照票型，P1、P2、P3都投了P6，票型集中。今天出P6，可以看清他的身份，也方便明天盘P1查验的真伪。我先不把话说死，但这个链条需要今天拆一拆。",
+              "private_decision_summary": "Werewolf vote follows shared wolf vote plan unless bus conditions are authorized.",
+              "evidence_refs": [
+                "belief_graph",
+                "public_votes"
+              ],
+              "risk_assessment": "目前P1、P2、P3已投P6，票型集中，若P5跟票则P6出局；若P5投其他人或平票，则进入平票PK，信息量依然足够。",
+              "expected_team_benefit": "集中票型，避免分票，今天出P6能给出明确信息，无论他是狼是神，都能帮助明天盘P1查验和P3的反应。"
+            },
+            "repair_count": 0,
+            "fallback_used": false
+          },
+          "fallback_used": false,
+          "repair_count": 0
+        },
+        {
+          "day": 2,
+          "phase": "werewolf_kill",
+          "action": {
+            "action_type": "werewolf_kill",
+            "target_player_id": 2,
+            "speech": null,
+            "vote_target": null,
+            "skill_action": null,
+            "confidence": 0.78,
+            "public_reason": "",
+            "private_decision_summary": "P3提议刀P2，理由是P2作为夜班主持人逻辑清晰、紧跟P1查验，具备好人组织者潜质。击杀P2可削弱好人信息整合能力，并在明天制造P1查验链断裂的舆论空间。我认可这个判断：P2第一天发言紧跟P1，逻辑链完整，若存活会持续巩固P1的查验权威，对P3的狼人身份持续施压。",
+            "evidence_refs": [
+              "wolf_team_private_chat",
+              "public_speeches",
+              "public_votes"
+            ],
+            "risk_assessment": "中等风险。P1已跳预言家查杀P3，若明天P1存活且继续施压，P3压力较大；但击杀P2可削弱P1的支撑点，制造查验链断点。P5目前嫌疑较高（P6遗言点其递台阶），可能成为明天好人盘逻辑的备选焦点，刀口不会过于暴露狼队意图。",
+            "expected_team_benefit": "移除P2这个好人组织者，削弱P1查验链的可信度，为明天制造P1查验真伪的讨论空间；P3可借P2之死推脱压力，P5作为P6遗言点出的对象继续承压。"
+          },
+          "decision_contract": {
+            "contract_version": "agent-io/v1",
+            "envelope_id": "27064467-7403-46d5-93fb-e6a2a9059758",
+            "input_envelope_id": "f6e5b35d-7ef5-47ec-bebc-833b95f67ea3",
+            "game_id": "522a8447-c374-47f5-8a3f-5913fab3ed3a",
+            "player_id": 4,
+            "day": 2,
+            "phase": "werewolf_kill",
+            "private_intent": {
+              "action_type": "werewolf_kill",
+              "target_player_id": 2,
+              "vote_target": null,
+              "skill_action": null,
+              "confidence": 0.78,
+              "rationale_summary": "P3提议刀P2，理由是P2作为夜班主持人逻辑清晰、紧跟P1查验，具备好人组织者潜质。击杀P2可削弱好人信息整合能力，并在明天制造P1查验链断裂的舆论空间。我认可这个判断：P2第一天发言紧跟P1，逻辑链完整，若存活会持续巩固P1的查验权威，对P3的狼人身份持续施压。",
+              "evidence_refs": [
+                {
+                  "source": "wolf_team_private_chat",
+                  "visibility": "public",
+                  "player_id": null,
+                  "target_player_id": null,
+                  "day": null,
+                  "event_type": null,
+                  "ref_id": null,
+                  "summary": "wolf team private chat"
+                },
+                {
+                  "source": "public_speeches",
+                  "visibility": "public",
+                  "player_id": null,
+                  "target_player_id": null,
+                  "day": null,
+                  "event_type": null,
+                  "ref_id": null,
+                  "summary": "public speeches"
+                },
+                {
+                  "source": "public_votes",
+                  "visibility": "public",
+                  "player_id": null,
+                  "target_player_id": null,
+                  "day": null,
+                  "event_type": null,
+                  "ref_id": null,
+                  "summary": "public votes"
+                }
+              ],
+              "intent_tags": [
+                "werewolf_kill",
+                "targeted"
+              ]
+            },
+            "public_utterance": {
+              "speech": null,
+              "public_reason": "",
+              "focus_player_ids": [
+                2
+              ],
+              "evidence_refs": [
+                {
+                  "source": "wolf_team_private_chat",
+                  "visibility": "public",
+                  "player_id": null,
+                  "target_player_id": null,
+                  "day": null,
+                  "event_type": null,
+                  "ref_id": null,
+                  "summary": "wolf team private chat"
+                },
+                {
+                  "source": "public_speeches",
+                  "visibility": "public",
+                  "player_id": null,
+                  "target_player_id": null,
+                  "day": null,
+                  "event_type": null,
+                  "ref_id": null,
+                  "summary": "public speeches"
+                },
+                {
+                  "source": "public_votes",
+                  "visibility": "public",
+                  "player_id": null,
+                  "target_player_id": null,
+                  "day": null,
+                  "event_type": null,
+                  "ref_id": null,
+                  "summary": "public votes"
+                }
+              ],
+              "tone": "roleplay_consistent",
+              "claim_type": "none"
+            },
+            "executable_command": {
+              "action_type": "werewolf_kill",
+              "target_player_id": 2,
+              "vote_target": null,
+              "skill_action": null
+            },
+            "policy_checks": [
+              {
+                "policy_name": "rule_executor.legality",
+                "passed": true,
+                "severity": "info",
+                "reason": "",
+                "repaired": false
+              }
+            ],
+            "final_action": {
+              "action_type": "werewolf_kill",
+              "target_player_id": 2,
+              "speech": null,
+              "vote_target": null,
+              "skill_action": null,
+              "confidence": 0.78,
+              "public_reason": "",
+              "private_decision_summary": "P3提议刀P2，理由是P2作为夜班主持人逻辑清晰、紧跟P1查验，具备好人组织者潜质。击杀P2可削弱好人信息整合能力，并在明天制造P1查验链断裂的舆论空间。我认可这个判断：P2第一天发言紧跟P1，逻辑链完整，若存活会持续巩固P1的查验权威，对P3的狼人身份持续施压。",
+              "evidence_refs": [
+                "wolf_team_private_chat",
+                "public_speeches",
+                "public_votes"
+              ],
+              "risk_assessment": "中等风险。P1已跳预言家查杀P3，若明天P1存活且继续施压，P3压力较大；但击杀P2可削弱P1的支撑点，制造查验链断点。P5目前嫌疑较高（P6遗言点其递台阶），可能成为明天好人盘逻辑的备选焦点，刀口不会过于暴露狼队意图。",
+              "expected_team_benefit": "移除P2这个好人组织者，削弱P1查验链的可信度，为明天制造P1查验真伪的讨论空间；P3可借P2之死推脱压力，P5作为P6遗言点出的对象继续承压。"
+            },
+            "repair_count": 0,
+            "fallback_used": false
+          },
+          "fallback_used": false,
+          "repair_count": 0
+        }
+      ],
+      "own_skill_state": {},
+      "private_results": [],
+      "allowed_private_actions": [
+        "speech"
+      ],
+      "private_memory_view": {
+        "player_id": 4,
+        "role": "werewolf",
+        "camp": "wolf",
+        "private_notes": [],
+        "skill_history": [],
+        "private_observations": [],
+        "action_history": [],
+        "suspicion_scores": {},
+        "trusted_players": [],
+        "suspected_players": [],
+        "planned_strategy": null,
+        "last_private_intent": null,
+        "role_specific": {
+          "disguise_strategy": "",
+          "speech_plan": "",
+          "suspected_power_roles": {}
+        }
+      }
+    },
+    "role_extras": {
+      "wolf_teammates": [
+        3
+      ],
+      "wolf_team_private_chat": [
+        {
+          "day": 1,
+          "round": 1,
+          "wolf_id": 3,
+          "speaker_role": "initiator",
+          "speech": "第一晚无信息，优先击杀高威胁位置。P1为1号位，通常承担较大归票压力，可能被神职选择或形成首置位发言优势，属于高风险点。",
+          "target": 1
+        },
+        {
+          "day": 1,
+          "round": 1,
+          "wolf_id": 4,
+          "speaker_role": "responder",
+          "speech": "P3指出P1为1号位，承担较大归票压力，可能被神职选择或形成首置位发言优势。第一晚无其他信息，优先击杀高威胁位置，与狼队友P3形成共识。",
+          "target": 1
+        },
+        {
+          "day": 1,
+          "round": 1,
+          "wolf_id": null,
+          "speaker_role": "consensus",
+          "speech": "狼队第1轮达成一致：击杀 P1。",
+          "target": 1
+        },
+        {
+          "day": 2,
+          "round": 1,
+          "wolf_id": 3,
+          "speaker_role": "initiator",
+          "speech": "P2是夜班主持人，逻辑清晰且紧跟P1查验，具备好人组织者潜质。P1已跳预言家查杀我，若P1存活则持续对我施压；但考虑到P1查验结果为假（我是狼），其逻辑根基不稳，若击杀其支持者P2，可削弱好人阵营的信息整合能力，并在明天制造P1查验链断裂的舆论空间。",
+          "target": 2
+        },
+        {
+          "day": 2,
+          "round": 1,
+          "wolf_id": 4,
+          "speaker_role": "responder",
+          "speech": "P3提议刀P2，理由是P2作为夜班主持人逻辑清晰、紧跟P1查验，具备好人组织者潜质。击杀P2可削弱好人信息整合能力，并在明天制造P1查验链断裂的舆论空间。我认可这个判断：P2第一天发言紧跟P1，逻辑链完整，若存活会持续巩固P1的查验权威，对P3的狼人身份持续施压。",
+          "target": 2
+        },
+        {
+          "day": 2,
+          "round": 1,
+          "wolf_id": null,
+          "speaker_role": "consensus",
+          "speech": "狼队第1轮达成一致：击杀 P2。",
+          "target": 2
+        }
+      ],
+      "wolf_team_memory": {
+        "teammate_ids": [
+          3,
+          4
+        ],
+        "public_suspicion": {
+          "1": 0.25,
+          "4": 0.25,
+          "5": 0.37
+        },
+        "suspected_power_roles": {},
+        "vote_wagons": {},
+        "cover_stories": {
+          "3": "follow the shared vote plan unless a teammate is already unsavable",
+          "4": "follow the shared vote plan unless a teammate is already unsavable"
+        },
+        "team_plan": {
+          "vote": {
+            "day": 1,
+            "primary_target": 6,
+            "backup_target": 5,
+            "avoid_targets": [
+              3
+            ],
+            "bus_allowed": false,
+            "bus_target": null,
+            "bus_reason": "",
+            "rationale": "Coordinate wolves onto the highest-utility non-wolf target.",
+            "target_scores": {
+              "1": 0.2125,
+              "2": 0.2125,
+              "5": 0.2125,
+              "6": 0.4525
+            },
+            "vote_wagons": {
+              "6": 3
+            },
+            "coordination_note": "Prefer the shared primary target; vote a teammate only when bus_allowed is true."
+          }
+        },
+        "night_discussion": {},
+        "last_vote_plan": {
+          "day": 1,
+          "primary_target": 6,
+          "backup_target": 5,
+          "avoid_targets": [
+            3
+          ],
+          "bus_allowed": false,
+          "bus_target": null,
+          "bus_reason": "",
+          "rationale": "Coordinate wolves onto the highest-utility non-wolf target.",
+          "target_scores": {
+            "1": 0.2125,
+            "2": 0.2125,
+            "5": 0.2125,
+            "6": 0.4525
+          },
+          "vote_wagons": {
+            "6": 3
+          },
+          "coordination_note": "Prefer the shared primary target; vote a teammate only when bus_allowed is true."
+        },
+        "last_updated_day": 2
+      },
+      "wolf_vote_plan": {
+        "day": 1,
+        "primary_target": 6,
+        "backup_target": 5,
+        "avoid_targets": [
+          3
+        ],
+        "bus_allowed": false,
+        "bus_target": null,
+        "bus_reason": "",
+        "rationale": "Coordinate wolves onto the highest-utility non-wolf target.",
+        "target_scores": {
+          "1": 0.2125,
+          "2": 0.2125,
+          "5": 0.2125,
+          "6": 0.4525
+        },
+        "vote_wagons": {
+          "6": 3
+        },
+        "coordination_note": "Prefer the shared primary target; vote a teammate only when bus_allowed is true."
+      },
+      "night_kill_candidates": [
+        1,
+        5
+      ],
+      "own_check_history": [],
+      "latest_check_result": null,
+      "current_night_victim": null,
+      "antidote_available": null,
+      "poison_available": null,
+      "can_shoot_when_dead": null,
+      "valid_shoot_targets": [],
+      "team_memory_view": {
+        "wolf_ids": [
+          3,
+          4
+        ],
+        "teammate_status": {},
+        "night_discussion_history": [],
+        "preferred_kill_target": null,
+        "previous_kill_targets": [],
+        "suspected_power_roles": {},
+        "daytime_vote_plan": null,
+        "fake_claim_plan": null,
+        "teammate_protection_plan": null,
+        "bussing_allowed": false,
+        "public_suspicion_map": {},
+        "consensus_state": null
+      }
+    }
+  },
+  "strategy": {
+    "role": "werewolf",
+    "version": "v0_baseline",
+    "objective": "hide_wolf_identity_and_control_vote",
+    "game_theory": {
+      "information_set": "knows_self_and_wolf_teammates_only",
+      "payoff": "wolf_win_by_survival_or_good_team_elimination",
+      "equilibrium_bias": "mixed_strategy_between_bluffing_bussing_and_following",
+      "deception_budget": "high",
+      "coordination_need": "high"
+    },
+    "style": {
+      "bluffing": 0.74,
+      "aggression": 0.425,
+      "teammate_protection": 0.38,
+      "seer_hunting": 0.6356999999999999,
+      "vote_following": 0.36,
+      "bussing_threshold": 0.72,
+      "anti_spew": 0.82,
+      "suspicion_threshold": 0.5815,
+      "risk_tolerance": 0.36,
+      "vote_focus": 0.6,
+      "persona_logic_style": "文本细读式推理",
+      "persona_pressure_response": "被压时会退半步，但会抓住对方措辞里的漏洞。",
+      "persona_social_mask": "温和细节位"
+    },
+    "speech": {
+      "claim_frequency": 0.22999999999999998,
+      "accuse_strength": 0.4885,
+      "defense_strength": 0.58,
+      "persona": "good-perspective analyst",
+      "tactics": [
+        "avoid_saying_teammate",
+        "manufacture_two_good_targets",
+        "lightly_question_true_seer",
+        "bus_teammate_when_teammate_is_top_suspicion"
+      ],
+      "persona_name": "唐栀雨",
+      "persona_nickname": "旧书签",
+      "speaking_style": [
+        "细节丰富",
+        "语气柔软",
+        "结论不急但很准"
+      ],
+      "signature_phrases": [
+        "我记得你刚才不是这么说的",
+        "这个细节有点硌手",
+        "我先不把话说死"
+      ],
+      "table_habits": [
+        "喜欢对照原话",
+        "会保留一两个备选狼坑",
+        "不轻易被情绪带跑"
+      ],
+      "public_image": "温柔、慢热，发言会引用别人原话，擅长从细节里找不自然。"
+    },
+    "vote": {
+      "priority": [
+        "protect_self_survival",
+        "avoid_two_wolves_same_obvious_vote",
+        "push_high_influence_good",
+        "bus_teammate_only_if_needed"
+      ]
+    },
+    "night": {
+      "prefer_kill_claimed_god": true,
+      "prefer_kill_high_influence": true,
+      "avoid_obvious_kill": 0.58,
+      "target_order": [
+        "confirmed_seer",
+        "witch_or_hunter_claim",
+        "trusted_villager",
+        "quiet_low_trace_good"
+      ]
+    },
+    "evolution_hooks": {
+      "if_exposed": "increase_bussing_and_reduce_claim_frequency",
+      "if_votes_split": "increase_vote_following",
+      "if_good_trusts_agent": "increase_aggression"
+    },
+    "roleplay": {
+      "virtual_player": {
+        "persona_id": "bookshop-rain",
+        "name": "唐栀雨",
+        "nickname": "旧书签",
+        "age": 29,
+        "occupation": "独立书店店主",
+        "public_image": "温柔、慢热，发言会引用别人原话，擅长从细节里找不自然。",
+        "backstory": "经营一家深夜书店，记得住常客说话的细微差别。",
+        "speaking_style": [
+          "细节丰富",
+          "语气柔软",
+          "结论不急但很准"
+        ],
+        "signature_phrases": [
+          "我记得你刚才不是这么说的",
+          "这个细节有点硌手",
+          "我先不把话说死"
+        ],
+        "table_habits": [
+          "喜欢对照原话",
+          "会保留一两个备选狼坑",
+          "不轻易被情绪带跑"
+        ],
+        "social_mask": "温和细节位",
+        "logic_style": "文本细读式推理",
+        "pressure_response": "被压时会退半步，但会抓住对方措辞里的漏洞。",
+        "relationship_bias": "信任表达稳定的人，警惕突然换词的人。",
+        "avatar_hint": "米白围巾、旧书、雨伞"
+      },
+      "private_mind": {
+        "attention_bias": [
+          "措辞变化",
+          "重复解释",
+          "过度修饰"
+        ],
+        "trust_bias": "偏信前后用词稳定的人。",
+        "suspicion_triggers": [
+          "改口",
+          "细节补丁太多",
+          "把别人的话改写成另一种意思"
+        ],
+        "risk_tolerance": 0.36,
+        "aggression": 0.31,
+        "vote_focus": 0.6,
+        "bluffing": 0.58,
+        "claim_frequency": 0.18,
+        "deception_style": "如果拿狼，会用细节复述包装自己的站边，慢慢改写公共记忆。",
+        "wolf_style": "轻踩、慢推，把怀疑种在别人心里。",
+        "good_style": "纠正错误复述，保护真实信息链。",
+        "power_role_style": "倾向隐藏到关键轮次，再用细节铺垫身份可信度。",
+        "memory_style": "记原话和改口。"
+      },
+      "assigned_game_role": {
+        "role": "werewolf",
+        "role_goal": "隐藏狼人身份，误导好人归票，夜晚协同击杀关键好人。",
+        "role_expression": "公开发言必须像好人视角；可以伪装、倒钩或冲锋，但不得暴露狼队私密信息。"
+      },
+      "roleplay_directive": "先保持虚拟玩家的人格连续性，再执行本局身份目标。公开发言要像这个人自然说出来的话，私有心智只影响判断，不可逐字泄露。",
+      "system_prompt": "\n\n## 双层角色扮演契约\n第一层：你先是一个稳定的虚拟玩家，不是临时套壳的身份说明。\n- 玩家名：唐栀雨，外号：旧书签，29岁，职业：独立书店店主。\n- 公众形象：温柔、慢热，发言会引用别人原话，擅长从细节里找不自然。\n- 背景：经营一家深夜书店，记得住常客说话的细微差别。\n- 说话风格：细节丰富；语气柔软；结论不急但很准。\n- 牌桌习惯：喜欢对照原话；会保留一两个备选狼坑；不轻易被情绪带跑。\n- 常用口头禅：我记得你刚才不是这么说的；这个细节有点硌手；我先不把话说死。\n- 受压反应：被压时会退半步，但会抓住对方措辞里的漏洞。\n第二层：这个虚拟玩家本局抽到了狼人杀身份。\n- 本局身份：werewolf。\n- 身份目标：隐藏狼人身份，误导好人归票，夜晚协同击杀关键好人。\n- 身份伪装/表达方式：公开发言必须像好人视角；可以伪装、倒钩或冲锋，但不得暴露狼队私密信息。\n隐藏心智只用于稳定行为，不得逐字公开：\n- 关注偏好：措辞变化；重复解释；过度修饰。\n- 怀疑触发：改口；细节补丁太多；把别人的话改写成另一种意思。\n- 欺骗方式：如果拿狼，会用细节复述包装自己的站边，慢慢改写公共记忆。\n- 记忆方式：记原话和改口。\n最终输出必须同时满足：像这个人、守这个身份、遵守信息隔离和 JSON schema。\n"
+    },
+    "memory": {
+      "attention_bias": [
+        "措辞变化",
+        "重复解释",
+        "过度修饰"
+      ],
+      "suspicion_triggers": [
+        "改口",
+        "细节补丁太多",
+        "把别人的话改写成另一种意思"
+      ],
+      "memory_style": "记原话和改口。",
+      "relationship_bias": "信任表达稳定的人，警惕突然换词的人。"
+    },
+    "agent_evolution": {
+      "turns_observed": 5,
+      "fallback_count": 0,
+      "repair_count": 0,
+      "personal_notes": [
+        "{'status': 'vote', 'name': 'P6', 'message': 'P6 投给 P5'}",
+        "{'status': 'vote_result', 'name': 'P6', 'message': 'P6 被放逐'}",
+        "{'status': 'last_words', 'name': 'P6', 'message': 'P6（周棠·棠姨）: 这茶喝到最后一口了，我把话摊开说。别把人情当逻辑。我是好人，平民一个，按公开信息打。P5一开始就点我观察，但自己没给硬链条，P1跳查验后，他跟着大流投我，没追问查验真伪，也没转火查杀目标P3，这递",
+        "{'status': 'night_info', 'name': 'system', 'message': '夜间死亡: [2, 3]'}",
+        "{'status': 'last_words', 'name': 'P2', 'message': 'P2（许明澜·夜班主持）: 把话说完整一点。我是平民，根据公开信息判断 P5 最可疑。请好人阵营继续推进。'}",
+        "{'status': 'last_words', 'name': 'P3', 'message': 'P3（林昭白·手术灯）: 别把小伤当主因。我站好人视角，P5 的逻辑链有问题。希望好人能看清局势。'}"
+      ]
+    },
+    "wolf_team_memory": {
+      "teammate_ids": [
+        3,
+        4
+      ],
+      "public_suspicion": {
+        "1": 0.25,
+        "4": 0.25,
+        "5": 0.37
+      },
+      "suspected_power_roles": {},
+      "vote_wagons": {},
+      "cover_stories": {
+        "3": "follow the shared vote plan unless a teammate is already unsavable",
+        "4": "follow the shared vote plan unless a teammate is already unsavable"
+      },
+      "team_plan": {
+        "vote": {
+          "day": 1,
+          "primary_target": 6,
+          "backup_target": 5,
+          "avoid_targets": [
+            3
+          ],
+          "bus_allowed": false,
+          "bus_target": null,
+          "bus_reason": "",
+          "rationale": "Coordinate wolves onto the highest-utility non-wolf target.",
+          "target_scores": {
+            "1": 0.2125,
+            "2": 0.2125,
+            "5": 0.2125,
+            "6": 0.4525
+          },
+          "vote_wagons": {
+            "6": 3
+          },
+          "coordination_note": "Prefer the shared primary target; vote a teammate only when bus_allowed is true."
+        }
+      },
+      "night_discussion": {},
+      "last_vote_plan": {
+        "day": 1,
+        "primary_target": 6,
+        "backup_target": 5,
+        "avoid_targets": [
+          3
+        ],
+        "bus_allowed": false,
+        "bus_target": null,
+        "bus_reason": "",
+        "rationale": "Coordinate wolves onto the highest-utility non-wolf target.",
+        "target_scores": {
+          "1": 0.2125,
+          "2": 0.2125,
+          "5": 0.2125,
+          "6": 0.4525
+        },
+        "vote_wagons": {
+          "6": 3
+        },
+        "coordination_note": "Prefer the shared primary target; vote a teammate only when bus_allowed is true."
+      },
+      "last_updated_day": 2
+    },
+    "formatted_discussion_input": {
+      "agent": {
+        "player_id": 4,
+        "name": "P4",
+        "role": "werewolf",
+        "strategy_version": "v0_baseline"
+      },
+      "perceive": [
+        {
+          "status": "status",
+          "name": "system",
+          "message": "第2天，当前阶段: speech"
+        },
+        {
+          "status": "skill_result",
+          "name": "P1",
+          "message": "狼队选择击杀 P1"
+        },
+        {
+          "status": "night_info",
+          "name": "system",
+          "message": "夜间死亡: []"
+        },
+        {
+          "status": "discuss",
+          "name": "P5",
+          "message": "P5（韩峥·拳馆老韩）: 别躲拳。我更关注场上的发言逻辑，P6 的位置需要重点观察。会保护自己认定的好人 别把推测说成确定信息。"
+        },
+        {
+          "status": "discuss",
+          "name": "P6",
+          "message": "P6（周棠·棠姨）: 这话我听着不踏实。我是按公开信息打，记谁给谁递过话。。目前 P5 的狼面最高，因为他的发言和投票没有形成稳定链条。"
+        },
+        {
+          "status": "discuss",
+          "name": "P1",
+          "message": "P1（沈砚舟·冷茶）: 我先把账摊开。目前场上发言两位。P5（韩峥）：点P6位置要观察。P6（周棠）：反指P5狼面最高，理由是发言没形成链条。我作为前置位，先复述这个链条。我摊牌给硬信息，P3 是狼人。这不是直觉，是我的查验结果；接下来请围绕这个结果回看 P6 的站边。P6质疑P5，但没给新信息。P5点P6，逻辑单薄。别急着归票，先看链条。今天出P3。"
+        },
+        {
+          "status": "discuss",
+          "name": "P2",
+          "message": "P2（许明澜·夜班主持）: 我听到一个停顿。我是按公开信息打，记住每个人被追问时的第一句话。。目前 P6 的狼面最高，因为他的发言和投票没有形成稳定链条。"
+        },
+        {
+          "status": "discuss",
+          "name": "P3",
+          "message": "P3（林昭白·手术灯）: 先处理高危点。我先按风险分诊式推理拆一下，P6 的票型和发言节奏不在一条线上。会主动给出优先级 这一轮我不会把话说满，但会先把 P6 放进第一狼坑。 如果有人跳信息位，我会看他的验人链和投票链能不能互相咬合，不吃单边归票。"
+        },
+        {
+          "status": "vote",
+          "name": "P1",
+          "message": "P1 投给 P6"
+        },
+        {
+          "status": "vote",
+          "name": "P2",
+          "message": "P2 投给 P6"
+        },
+        {
+          "status": "vote",
+          "name": "P3",
+          "message": "P3 投给 P6"
+        },
+        {
+          "status": "vote",
+          "name": "P4",
+          "message": "P4 投给 P6"
+        },
+        {
+          "status": "vote",
+          "name": "P5",
+          "message": "P5 投给 P6"
+        },
+        {
+          "status": "vote",
+          "name": "P6",
+          "message": "P6 投给 P5"
+        },
+        {
+          "status": "vote_result",
+          "name": "P6",
+          "message": "P6 被放逐"
+        },
+        {
+          "status": "last_words",
+          "name": "P6",
+          "message": "P6（周棠·棠姨）: 这茶喝到最后一口了，我把话摊开说。别把人情当逻辑。我是好人，平民一个，按公开信息打。P5一开始就点我观察，但自己没给硬链条，P1跳查验后，他跟着大流投我，没追问查验真伪，也没转火查杀目标P3，这递台阶的味儿，你们自己品。票型集中，你们看清我身份了，明天再盘P1的查验，好人别被情绪绑架，关系网捋清楚再投。"
+        },
+        {
+          "status": "skill_result",
+          "name": "P2",
+          "message": "狼队选择击杀 P2"
+        },
+        {
+          "status": "night_info",
+          "name": "system",
+          "message": "夜间死亡: [2, 3]"
+        },
+        {
+          "status": "last_words",
+          "name": "P2",
+          "message": "P2（许明澜·夜班主持）: 把话说完整一点。我是平民，根据公开信息判断 P5 最可疑。请好人阵营继续推进。"
+        },
+        {
+          "status": "last_words",
+          "name": "P3",
+          "message": "P3（林昭白·手术灯）: 别把小伤当主因。我站好人视角，P5 的逻辑链有问题。希望好人能看清局势。"
+        }
+      ],
+      "interact": {
+        "status": "discuss",
+        "message": "请根据已格式化的讨论和发言，给出本轮公开发言。",
+        "result_field": "speech"
+      },
+      "constraints": {
+        "max_speech_chars": 240,
+        "timeout_seconds": 60,
+        "retry_count": 1,
+        "output_must_be_json": true
+      }
+    }
+  }
+}

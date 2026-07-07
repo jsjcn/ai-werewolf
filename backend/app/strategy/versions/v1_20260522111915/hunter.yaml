@@ -1,0 +1,12 @@
+role: hunter
+version: evolved_candidate
+style:
+  aggression: 0.53
+  trust_threshold: 0.55
+  suspicion_threshold: 0.61
+speech:
+  claim_frequency: 0.21
+  accuse_strength: 0.61
+  defense_strength: 0.78
+day:
+  shoot_highest_suspicion_on_death: true

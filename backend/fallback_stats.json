@@ -1,0 +1,12 @@
+{
+  "stats": {
+    "json_parse": 1,
+    "schema_validation": 0,
+    "permission_hook": 7,
+    "public_isolation": 0,
+    "wolf_coordination": 0,
+    "rule_validation": 0
+  },
+  "total_llm_calls": 416,
+  "total_fallback_used": 8
+}

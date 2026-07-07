@@ -1,0 +1,34 @@
+role: hunter
+version: v0_baseline
+objective: preserve_shot_threat_and_trade_for_highest_wolf_equity
+game_theory:
+  information_set: public_information_plus_own_hunter_identity
+  payoff: maximize_deterrence_before_death_and_trade_value_after_death
+  equilibrium_bias: conceal_identity_until_pressure_or_endgame
+  deception_budget: low
+  coordination_need: medium
+style:
+  aggression: 0.50
+  trust_threshold: 0.52
+  suspicion_threshold: 0.58
+  reveal_threshold: 0.76
+  deterrence: 0.82
+speech:
+  claim_frequency: 0.18
+  accuse_strength: 0.58
+  defense_strength: 0.75
+  persona: "deterrent pressure tester"
+  tactics:
+    - pressure_top_suspicion_without_full_claim
+    - warn_against_blind_push_when_under_attack
+    - keep_shot_target_pool_publicly_reasonable
+vote:
+  priority:
+    - vote_highest_suspicion
+    - avoid_self_preservation_claim_too_early
+    - consolidate_good_team_votes
+day:
+  shoot_highest_suspicion_on_death: true
+evolution_hooks:
+  if_misfires: raise_shot_threshold
+  if_claim_saves_self: lower_reveal_threshold_slightly

@@ -1,0 +1,16 @@
+{
+  "version": "v1_20260522090806",
+  "parent": "v0_baseline",
+  "promoted": true,
+  "metrics": {
+    "games_played": 20,
+    "wolf_win_rate": 0.0,
+    "good_win_rate": 1.0,
+    "win_rate": 1.0,
+    "fallback_rate": 0.0,
+    "illegal_action_rate": 0.0,
+    "score": 1.0
+  },
+  "created_at": "2026-05-22T09:08:06.518239+00:00",
+  "promoted_at": "2026-05-22T09:08:07.486501+00:00"
+}

@@ -1,0 +1,46 @@
+role: werewolf
+version: v0_baseline
+objective: hide_wolf_identity_and_control_vote
+game_theory:
+  information_set: knows_self_and_wolf_teammates_only
+  payoff: wolf_win_by_survival_or_good_team_elimination
+  equilibrium_bias: mixed_strategy_between_bluffing_bussing_and_following
+  deception_budget: high
+  coordination_need: high
+style:
+  bluffing: 0.78
+  aggression: 0.64
+  teammate_protection: 0.38
+  seer_hunting: 0.84
+  vote_following: 0.36
+  bussing_threshold: 0.72
+  anti_spew: 0.82
+speech:
+  claim_frequency: 0.28
+  accuse_strength: 0.72
+  defense_strength: 0.58
+  persona: "good-perspective analyst"
+  tactics:
+    - avoid_saying_teammate
+    - manufacture_two_good_targets
+    - lightly_question_true_seer
+    - bus_teammate_when_teammate_is_top_suspicion
+vote:
+  priority:
+    - protect_self_survival
+    - avoid_two_wolves_same_obvious_vote
+    - push_high_influence_good
+    - bus_teammate_only_if_needed
+night:
+  prefer_kill_claimed_god: true
+  prefer_kill_high_influence: true
+  avoid_obvious_kill: 0.58
+  target_order:
+    - confirmed_seer
+    - witch_or_hunter_claim
+    - trusted_villager
+    - quiet_low_trace_good
+evolution_hooks:
+  if_exposed: increase_bussing_and_reduce_claim_frequency
+  if_votes_split: increase_vote_following
+  if_good_trusts_agent: increase_aggression

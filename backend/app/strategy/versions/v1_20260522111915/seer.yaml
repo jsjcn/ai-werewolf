@@ -1,0 +1,13 @@
+role: seer
+version: evolved_candidate
+style:
+  aggression: 0.48
+  trust_threshold: 0.58
+  suspicion_threshold: 0.48
+speech:
+  claim_frequency: 0.48
+  accuse_strength: 0.58
+  defense_strength: 0.68
+night:
+  prefer_check_high_suspicion: true
+  avoid_repeat_checks: true

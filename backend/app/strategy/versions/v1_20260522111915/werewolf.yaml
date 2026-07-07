@@ -1,0 +1,16 @@
+role: werewolf
+version: evolved_candidate
+style:
+  bluffing: 0.67
+  aggression: 0.6
+  teammate_protection: 0.5
+  seer_hunting: 0.75
+  vote_following: 0.47
+speech:
+  claim_frequency: 0.27
+  accuse_strength: 0.65
+  defense_strength: 0.6
+night:
+  prefer_kill_claimed_god: true
+  prefer_kill_high_influence: true
+  avoid_obvious_kill: 0.4
